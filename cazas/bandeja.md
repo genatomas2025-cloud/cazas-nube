@@ -26,6 +26,22 @@ histórico.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Kit Contable Definitivo — Colección Completa (planillas + cuadernillos de impuestos, ~$17.990) — Formación Práctica AR · `contabilidad/kit-contable-guatemala` (hijo AR) · 2026-12-08 · sesión ES (tarde)
+- **Qué es:** «Kit Contable Definitivo – Colección Completa» / «Combo Contable»: planillas y modelos contables listos, 7 cuadernillos de impuestos, 333 ejercicios, 9 liquidaciones resueltas, bonos; «todo por $17.990» (moneda local, probable ARS). Página sin cara ni marca personal.
+- **Por qué es ganador:** cohorte 7+ **≥ 47 / ≥ 50 en AR** solo del SKU Kit (piso por tope API; la página tiene ≥ 83 activos) · ads creados en ≥ 12 fechas, de hace ~20 días hasta hoy · mismo título repetido ×40+ · moldes secundarios activos (Monotributo, IVA, Ganancias, liquidación de sueldos) · solo AR (0 en los otros 8 países).
+- **Qué hacer:** modelar el kit tal cual («planillas listas + cuadernillos por impuesto + casos resueltos + bonos») · destino: mercado hispano con otro fisco (MX SAT, CO DIAN, PE SUNAT, CL SII) u otro que elijas al revisar · ángulo: «abrís, completás y listo».
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&view_all_page_id=1314377845092137&search_type=page&media_type=all
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir (si es físico «anillado» o PDF; un ad dice «POV: el Combo Contable anillado»). Snapshots: https://www.facebook.com/ads/library/?id=1699216705266145 · https://www.facebook.com/ads/library/?id=2727566447694445
+- Score 2/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API, snapshot no verificado desde la nube.
+
+**Señales del día ES (2026-12-08, tarde):**
+- Reforma tributaria (page 1394329377105320, AR/MX/CO): 86 activos, 0 con 7+ días; fábrica de «mapas visuales» multi-tema (monotributo, RESICO, contabilidad gubernamental, causa raíz); re-medir el 2026-12-15.
+- Pagá menos impuestos (page 1513277631867614, AR): 13 ads, todos de hoy; sin cohorte.
+- Casa Educativa (page 1257584954115808, AR): 2 / 29 (mapas visuales: impuestos, bovinos, sueldo); no llega.
+- Skills Illustrated (page 1492143260638583): 5 / 40 («ilustrado + 2 regalos», gobernanza societaria); el grueso es de hace 6 días; re-medir.
+- Mapa Contable (page 1657196224137499): 0 / 5, lanzamiento de hace 2 días; Ebookify GT y Mapa Contable comparten el molde «kit contable».
+
 ### 🎯 Kit Contable Práctico (70 casos de contabilidad, PDF + Excel) — Ebookify GT · `contabilidad/kit-contable-guatemala` (nodo nuevo) · 2026-12-08 · sesión ES
 - **Qué es:** kit digital «70 casos de contabilidad de Guatemala, en PDF + Excel» con calculadoras de aguinaldo, IVA y fechas SAT/IGSS/Declaraguate; cierra «por transferencia», precio no visible. Sin cara ni marca personal.
 - **Por qué es ganador:** cohorte 7+ **28 / 33 en GT** (MX 8 / 17) · cohortes a 7·12·22·25·28·31 días + ads creados hoy · título «Kit Contable Práctico Guatemala» repetido ×7 · mismo molde ya localizado a México (SAT) · página multi-SKU (también corre OBD2).
