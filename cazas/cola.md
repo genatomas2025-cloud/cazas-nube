@@ -105,6 +105,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-08 | ES (nube, tarde) | B perforar (ningún nodo libre >7 días: se perfora contabilidad/kit-contable-guatemala con keywords/fiscos nuevos) | contabilidad/kit-contable-guatemala | en curso | en curso | en curso |
 | 2026-12-08 | ES (nube, mañana) | B perforar | mecanica-automotriz/fichas-diagnostico | códigos OBD2 · mecánico diésel PDF · transmisión automática manual · diagramas eléctricos automotriz · manual taller motos · sensores automotriz fallas (+12 conteos por page_id) | 1 tarjeta (Kit Contable GT, Ebookify, 28/33 GT; fuera del nodo); 6 señales | mecanica-automotriz/fichas-diagnostico: profundo en ES (6 subejes mirados, ninguno ≥10 salvo OBD2 ya tarjeta) |
 | 2026-12-07 | ES (nube, prueba manual) | A huella | — | hotmart · acceso inmediato PDF · plantillas editables (+9 conteos por page_id) | 1 tarjeta (Diagnóstico Certo MX, ≥11/138); 5 señales | nodo nuevo mecanica-automotriz/fichas-diagnostico: superficial |
 | | | | | | | |
