@@ -100,5 +100,6 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-08 | ES (nube, mañana) | B perforar | mecanica-automotriz/fichas-diagnostico | en curso | en curso | en curso |
 | 2026-12-07 | ES (nube, prueba manual) | A huella | — | hotmart · acceso inmediato PDF · plantillas editables (+9 conteos por page_id) | 1 tarjeta (Diagnóstico Certo MX, ≥11/138); 5 señales | nodo nuevo mecanica-automotriz/fichas-diagnostico: superficial |
 | | | | | | | |
