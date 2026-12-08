@@ -97,4 +97,5 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-07 | ES (nube, mañana) | A huella | — | en curso | en curso | — |
 | | | | | | | |
