@@ -35,7 +35,10 @@ los nichos que emergen.
 
 | Nodo | Padre | Mercados | Estado | Cobertura | Próxima acción |
 |---|---|---|---|---|---|
-| mecanica-automotriz/fichas-diagnostico | — | ES | superficial | 2026-12-07: 1 página medida (Diagnóstico Certo, MX) | apareció por huella el 2026-12-07; perforar: avatar mecánico/taller, subnichos diésel, transmisión, sensores, motos |
+| mecanica-automotriz/fichas-diagnostico | — | ES | profundo | 2026-12-08: 6 keywords nativas × bloque ES + 12 conteos; subejes diésel, transmisión, sensores, diagramas, motos mirados; solo OBD2 (Diagnóstico Certo) con cohorte ≥10 | modo C: re-medir El Mecánico Automotriz (2026-12-15), TodoAprende, Diagnóstico Certo diésel |
+| contabilidad/kit-contable-guatemala | — | ES | virgen | 2026-12-08: apareció por barrido OBD2; Ebookify GT 28/33, MX 8/17 | apareció el 2026-12-08; perforar: avatar contador/emprendedor, otros fiscos (DIAN, SUNAT, AFIP, SII), nóminas/aguinaldo |
+| fichas-tecnicas/aprende-con-guias-profesionales | — | ES | virgen | 2026-12-08: 1 página (1380966491766673, MX), ~1765 ads, fábrica multi-industria | mapear catálogo por ofertas; buscar cuál repite ≥10 con 7+ días |
+| oficios/serie-oficios | — | ES | virgen | 2026-12-08: 1 página (1334674903071850), 138 ads, multi-oficio | observar; ninguna oferta con ≥10 y 7+ días |
 | recetarios | — | todas | 🔴 | — | **EXCLUIDO por el dueño en la instalación: no se busca, no se perfora, no se agrega como hijo** |
 | neurokits | — | todas | 🔴 | — | **EXCLUIDO por el dueño en la instalación: no se busca, no se perfora, no se agrega como hijo** |
 | actividades-para-personas-mayores | — | todas | 🔴 | — | **EXCLUIDO por el dueño en la instalación: no se busca, no se perfora, no se agrega como hijo** |
@@ -68,6 +71,8 @@ Cada sesión la lee antes de generar keywords y **agrega** las que descubre.
 | página que devuelve **0 con `ALL`** | no está pausada: ya no existe | anotarla como desaparecida |
 | `hotmart` en el bloque ES | ~50 ads creados hoy, cohorte invisible | sirve para nombres de página; medir con `page_ids` |
 | ads de una misma página en ES/EN/IT/FR | inflan la cohorte | contar solo títulos en español |
+| `códigos OBD2`, `manual taller motos`, `transmisión automática manual` (ES) | traen scanners, herramientas y concesionarias (ecommerce / autos usados) | `fichas` + materia, `caja automática PDF`; leer el título del creativo |
+| `page_ids` sin keyword en páginas grandes | solo devuelve los 50 más recientes (cohorte invisible) | `page_ids` + keyword angosta del título para ver la cola |
 | un whale migra de página sin apagar el negocio | contar solo la página madre lo da por muerto | contar también las páginas hermanas de su ficha |
 
 ## Operadores a seguir (modo C)
@@ -100,6 +105,6 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-12-08 | ES (nube, mañana) | B perforar | mecanica-automotriz/fichas-diagnostico | en curso | en curso | en curso |
+| 2026-12-08 | ES (nube, mañana) | B perforar | mecanica-automotriz/fichas-diagnostico | códigos OBD2 · mecánico diésel PDF · transmisión automática manual · diagramas eléctricos automotriz · manual taller motos · sensores automotriz fallas (+12 conteos por page_id) | 1 tarjeta (Kit Contable GT, Ebookify, 28/33 GT; fuera del nodo); 6 señales | mecanica-automotriz/fichas-diagnostico: profundo en ES (6 subejes mirados, ninguno ≥10 salvo OBD2 ya tarjeta) |
 | 2026-12-07 | ES (nube, prueba manual) | A huella | — | hotmart · acceso inmediato PDF · plantillas editables (+9 conteos por page_id) | 1 tarjeta (Diagnóstico Certo MX, ≥11/138); 5 señales | nodo nuevo mecanica-automotriz/fichas-diagnostico: superficial |
 | | | | | | | |
