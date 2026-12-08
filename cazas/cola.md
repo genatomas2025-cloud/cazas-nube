@@ -35,6 +35,7 @@ los nichos que emergen.
 
 | Nodo | Padre | Mercados | Estado | Cobertura | Próxima acción |
 |---|---|---|---|---|---|
+| mecanica-automotriz/fichas-diagnostico | — | ES | superficial | 2026-12-07: 1 página medida (Diagnóstico Certo, MX) | apareció por huella el 2026-12-07; perforar: avatar mecánico/taller, subnichos diésel, transmisión, sensores, motos |
 | recetarios | — | todas | 🔴 | — | **EXCLUIDO por el dueño en la instalación: no se busca, no se perfora, no se agrega como hijo** |
 | neurokits | — | todas | 🔴 | — | **EXCLUIDO por el dueño en la instalación: no se busca, no se perfora, no se agrega como hijo** |
 | actividades-para-personas-mayores | — | todas | 🔴 | — | **EXCLUIDO por el dueño en la instalación: no se busca, no se perfora, no se agrega como hijo** |
@@ -65,6 +66,8 @@ Cada sesión la lee antes de generar keywords y **agrega** las que descubre.
 | snapshot sin espera | `get_page_text` devuelve solo el encabezado | `wait` 4 s antes de leer |
 | landing de operador 🇧🇷 | geo-redirige por idioma | el precio del mercado cazado se mira desde el checkout |
 | página que devuelve **0 con `ALL`** | no está pausada: ya no existe | anotarla como desaparecida |
+| `hotmart` en el bloque ES | ~50 ads creados hoy, cohorte invisible | sirve para nombres de página; medir con `page_ids` |
+| ads de una misma página en ES/EN/IT/FR | inflan la cohorte | contar solo títulos en español |
 | un whale migra de página sin apagar el negocio | contar solo la página madre lo da por muerto | contar también las páginas hermanas de su ficha |
 
 ## Operadores a seguir (modo C)
@@ -97,5 +100,5 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-12-07 | ES (nube, mañana) | A huella | — | en curso | en curso | — |
+| 2026-12-07 | ES (nube, prueba manual) | A huella | — | hotmart · acceso inmediato PDF · plantillas editables (+9 conteos por page_id) | 1 tarjeta (Diagnóstico Certo MX, ≥11/138); 5 señales | nodo nuevo mecanica-automotriz/fichas-diagnostico: superficial |
 | | | | | | | |
