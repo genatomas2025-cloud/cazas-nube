@@ -20,7 +20,7 @@ skills/cazar/       # la skill, dentro del repo porque la nube no tiene ~/.claud
 Se busca: infoproducto digital de bajo ticket (PDF, guías, plantillas, planners, mini-cursos grabados). No se trae nunca: marca personal (la cara del dueño vende), producto físico cuyo mecanismo es el objeto, servicios, mentorías y cursos en vivo, y los nichos excluidos por el dueño: recetarios, neurokits, actividades-para-personas-mayores, manualidades, relaciones, religion.
 
 **Reglas de la caza:** (1) un mercado marcado «fuente» se caza para llevar la oferta a otro lado, nunca como
-destino: el veredicto dice a cuál de el mercado hispano (MX, CO, AR, PE, CL, BO, EC, GT, ES) u otro mercado que el dueño elija al revisar se lleva. (2) El **embudo WhatsApp/Messenger es válido**: test
+destino: el veredicto dice a qué destino se lleva: el mercado hispano (MX, CO, AR, PE, CL, BO, EC, GT, ES) u otro mercado que el dueño elija al revisar. (2) El **embudo WhatsApp/Messenger es válido**: test
 del copy, escalera «no evaluable», precio piso, **nunca se le escribe al vendedor**. (3) **El cero no descarta**:
 un nicho se declara DESCARTAR solo con 4-5 keywords nativas, un nivel de subnichos mirado y `ALL`. (4) El descarte
 se registra **por eje × mercado**, no por nicho entero.
