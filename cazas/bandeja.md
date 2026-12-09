@@ -26,6 +26,20 @@ histórico.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «7 cuadernillos + 5 plantillas de Excel» (kit contable SAT, planillas + cuadernillos de impuestos) — Andrea MX · `contabilidad/kit-contable-guatemala` (hijo MX) · 2026-12-09 · sesión ES (tarde)
+- **Qué es:** kit digital «7 cuadernillos + 5 plantillas de Excel» (contabilidad e impuestos México, «Descárgalo ahora»); precio y entrega no visibles (moneda USD en la API). Página «Andrea»: nombre de persona, títulos sin cara visible.
+- **Por qué es ganador:** cohorte 7+ **10 / 20 en MX** (justo en la vara) · creados en 4 fechas: hace ~26 d, ~15 d, ~5 d y ~1 d · mismo título repetido ×17 · página viva (tanda nueva de hace 18 h) · mismo molde que el Kit Contable AR de la tarjeta del 12-08.
+- **Qué hacer:** modelar el kit tal cual («7 cuadernillos por impuesto + 5 plantillas Excel») · destino: mercado hispano con otro fisco (CO DIAN, PE SUNAT, CL SII) u otro que elijas al revisar · ángulo: «descargalo y completá, sin contador».
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=1514478781740559&search_type=page&media_type=all
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir (si es PDF o físico, precio, y si «Andrea» es marca personal). Snapshots: https://www.facebook.com/ads/library/?id=1473047764985929 · https://www.facebook.com/ads/library/?id=29586865270920285
+- Score 2/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API, snapshot no verificado desde la nube.
+
+**Señales del día ES (2026-12-09, tarde):**
+- Ebookify (page 530640753468877): «70 casos de contabilidad de México» ×1 ad activo reciente; ya es tarjeta GT.
+- CL (SII): Nubox y Bicom son software; PDF Para Pymes y Cartapra 1 ad cada una; sin cohorte.
+- ES (España, autónomos/Hacienda): 0 con una keyword; falta barrer con más keywords y `ALL`.
+
 ### 🎯 «<Tema>: manual visual» / «guía práctica» (fábrica multi-SKU técnico-sanitaria, PDF) — TodoAprende MX · `fichas-tecnicas/manuales-visuales-todoaprende` (nodo nuevo) · 2026-12-09 · sesión ES (modo C)
 - **Qué es:** catálogo de «manuales visuales» y «guías prácticas» por tema (quimioterapia, urgencias, radiografía de tórax, mecánica de motos, análisis de aguas, tableros eléctricos, motores y variadores, ecografía, gestión de proyectos…); formato y precio no visibles (moneda MXN). Sin cara ni marca personal.
 - **Por qué es ganador:** cohorte 7+ **≈ 49 / 49 en MX** con «manual visual» (50 / 50 en el bloque ES, piso por tope de API) · creados en ≥ 3 fechas (hace ~11, ~14 y ~18 días) + tanda nueva de hace 6 días (35 ads) · página viva y multi-SKU (~181 activos) · por tema ninguno llega solo a 10 (urgencias ~7, radiografía ~7, motos ~7): gana la página, no un SKU.

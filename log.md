@@ -9,3 +9,5 @@
 ## [2026-12-08] caza-auto | ES B perforar contabilidad (tarde) → 1 candidato a bandeja
 
 ## [2026-12-09] caza-auto | ES C operadores (re-mediciones) → 1 candidato a bandeja
+
+## [2026-12-09] caza-auto | ES B perforar contabilidad (tarde) → 1 candidato a bandeja
