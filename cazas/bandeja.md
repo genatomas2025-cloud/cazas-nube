@@ -26,6 +26,22 @@ histórico.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Packs a $99 MXN por profesión/oficio» (+25 plantillas Excel, +100 formatos para obra, Kit Jurídico, Kit Psicología, +4.000 archivos de nutrición…) — Media Center México MX · `packs-low-ticket/media-center-mexico` (nodo nuevo) · 2026-12-10 · sesión ES (tarde)
+- **Qué es:** biblioteca de packs digitales a «$99» MXN (~US$5) por profesión: plantillas Excel, formatos editables, libros PDF, tests y «cursos en video»; un SKU por rubro (jurídico, psicología, nutrición, obra, emprendedores, marketing). Página de empresa, sin persona en los títulos.
+- **Por qué es ganador:** cohorte 7+ **≥ 22 / 107 activos en MX** (piso; 12 solo con «Formatos editables») · ≥ 12 fechas de creación, de hace ~77 d hasta hoy (15 ads nuevos hoy de Kit Jurídico) · molde de precio único repetido en 12+ SKUs · por SKU ninguno llega solo a 10: gana la página.
+- **Qué hacer:** modelar el molde «pack $99 por profesión» con 1-2 rubros de plantillas/formatos (no cursos de terceros) · destino: mercado hispano con otra moneda/precio u otro que elijas al revisar · ángulo: «todo listo para usar por menos que un café». Ojo: parte de los packs (libros, cursos, softwares) parece compilación de terceros.
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=102603028861491&search_type=page&media_type=all
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir (qué entrega, si es descarga o WhatsApp, upsells). Snapshots: https://www.facebook.com/ads/library/?id=1168162955716956 · https://www.facebook.com/ads/library/?id=1863347008127077
+- Score 2/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API, snapshot no verificado desde la nube.
+
+**Señales del día ES (2026-12-10, tarde):**
+- Cuentas Claras (page 1471543899379249, ES-España): «Kit del autónomo 2027 · 7 cuadernos + 5 regalos» (modelos 303/130), 22 activos, 0 con 7+ d (el más viejo hace 5,7 d); mismo molde que Andrea MX / Kit Contable AR; madura 12-12, re-medir.
+- Kit Nutri Pro (page 1539654119224796): clon de Nutri Listo («+1.600 materiales · 9 módulos», «Pago único · Acceso inmediato»), 0 con 7+ d (el más viejo hace 5,8 d); madura 12-12, re-medir.
+- Aprender Creciendo (page 1571342056054397): «88 fichas listas para imprimir» terapia infantil + «210 actividades para aprender a leer», todo de hace ~2 d; sin cohorte, re-medir 12-14.
+- Melisa López y Base Digital («Kit Contable 2027 · 7 cuadernos + 8 regalos», USD): apagadas, última tanda de hace ~16-18 d.
+- Kinesiología y psicología (fichas/plantillas): sin oferta con cohorte; Mentoría Global («Ingeniería total») es mentoría, no va.
+
 ### 🎯 «+1.500 materiales · 7 módulos» (biblioteca de materiales para nutricionistas, acceso inmediato) — Consultorio Nutri Listo · `salud/materiales-nutricionistas` (nodo nuevo) · 2026-12-10 · sesión ES (mañana)
 - **Qué es:** paquete de «+1.500 materiales en 7 módulos» para nutricionistas (planes, fichas, plantillas), «pago único · acceso inmediato»; precio no visible (moneda USD). Página sin persona visible en el nombre.
 - **Por qué es ganador:** cohorte 7+ **14 / 50** (piso; est. 97 activos) · creados en 6 fechas, el más viejo hace ~14 d y tanda nueva de hoy · 3 mensajes repetidos (23 / 15 / 12 ads) · prueba social «4.7/5 +3400 Nutricionistas».

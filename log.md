@@ -13,3 +13,5 @@
 ## [2026-12-09] caza-auto | ES B perforar contabilidad (tarde) → 1 candidato a bandeja
 
 ## [2026-12-10] caza-auto | ES A huella → 2 candidatos a bandeja
+
+## [2026-12-10] caza-auto | ES B perforar contabilidad + nutricionistas (tarde) → 1 candidato a bandeja
