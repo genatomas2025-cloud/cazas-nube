@@ -26,6 +26,32 @@ histórico.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «+1.500 materiales · 7 módulos» (biblioteca de materiales para nutricionistas, acceso inmediato) — Consultorio Nutri Listo · `salud/materiales-nutricionistas` (nodo nuevo) · 2026-12-10 · sesión ES (mañana)
+- **Qué es:** paquete de «+1.500 materiales en 7 módulos» para nutricionistas (planes, fichas, plantillas), «pago único · acceso inmediato»; precio no visible (moneda USD). Página sin persona visible en el nombre.
+- **Por qué es ganador:** cohorte 7+ **14 / 50** (piso; est. 97 activos) · creados en 6 fechas, el más viejo hace ~14 d y tanda nueva de hoy · 3 mensajes repetidos (23 / 15 / 12 ads) · prueba social «4.7/5 +3400 Nutricionistas».
+- **Qué hacer:** modelar el molde «biblioteca de materiales para un oficio» con otra profesión (psicólogos, kinesiólogos, docentes) · destino: mercado hispano u otro que elijas al revisar · ángulo: «todo listo para usar en consulta, pago único».
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1431610173366748&search_type=page&media_type=all (país principal no determinado por API)
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir (qué entrega, precio, si es PDF o plataforma). Snapshot: https://www.facebook.com/ads/library/?id=1149888621020305
+- Score 2/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API, snapshot no verificado desde la nube.
+
+### 🎯 Guías de reparación por modelo de auto clásico («Aprendé con tu propio 12», Fiat 600…) — Garage Clásico AR · `mecanica-automotriz/guias-autos-clasicos` (nodo nuevo) · 2026-12-10 · sesión ES (mañana)
+- **Qué es:** guías/curso por modelo clásico (Renault 12, Fiat 600) para arreglar el propio auto; formato y precio no visibles (moneda ARS). Página sin cara en los títulos.
+- **Por qué es ganador:** cohorte 7+ **10 / 27 en AR** (justo en la vara) · 3 fechas de creación, el más viejo hace ~7 d, más nuevo hace 1 d · un título por modelo (molde replicable) · ads de la misma página en otra keyword: 8 más nuevos.
+- **Qué hacer:** modelar el molde «tu <modelo> como el primer día» · destino: otro mercado con parque de autos viejos (MX, CO, PE) u otro que elijas al revisar · ángulo: «aprendé con tu propio auto, sin taller».
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&view_all_page_id=1522597424260236&search_type=page&media_type=all
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir (si es PDF/curso grabado o taller presencial). Snapshot: https://www.facebook.com/ads/library/?id=2029460237719745
+- Score 2/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API, snapshot no verificado desde la nube.
+
+**Señales del día ES (2026-12-10, mañana):**
+- CMDigital (page 962417550298160): 10 / 50 (piso, est. 64), «Mega Pack Profesor de X 2027» multi-SKU en USD; 9 fechas; pack de plantillas para docentes, volver a medir.
+- Biblioteca Digital (page 1263171113555351): 12 / 14 en ARS, «Acceso inmediato ✅»; el copy no dice qué vende: verificar en la PC.
+- Lucía Herrera (page 1220751484465091): 15 / 39, «Acceso de por vida desde US$ 5.90»; producto desconocido (nombre de persona; otra página homónima vende «300 recetas fit»): verificar en la PC.
+- Aula Digital Pro (page 116125031391407): 19 / 50 piso, WhatsApp «Recíbelo por WhatsApp»; mezcla con recetas, sin oferta única clara.
+- La Estantería Digital (page 1041964445671562): 15 / 37, «Lashistas Top» (19) + crochet; mezcla con manualidades; sin oferta única limpia.
+- Tips De Vida (page 1280862821781374): 5 / 16 COP; Kit del Tasador (1508033332385268): 0 / 26, todo de menos de 7 días, madura el 12-11, re-medir.
+
 ### 🎯 «7 cuadernillos + 5 plantillas de Excel» (kit contable SAT, planillas + cuadernillos de impuestos) — Andrea MX · `contabilidad/kit-contable-guatemala` (hijo MX) · 2026-12-09 · sesión ES (tarde)
 - **Qué es:** kit digital «7 cuadernillos + 5 plantillas de Excel» (contabilidad e impuestos México, «Descárgalo ahora»); precio y entrega no visibles (moneda USD en la API). Página «Andrea»: nombre de persona, títulos sin cara visible.
 - **Por qué es ganador:** cohorte 7+ **10 / 20 en MX** (justo en la vara) · creados en 4 fechas: hace ~26 d, ~15 d, ~5 d y ~1 d · mismo título repetido ×17 · página viva (tanda nueva de hace 18 h) · mismo molde que el Kit Contable AR de la tarjeta del 12-08.

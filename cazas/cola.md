@@ -37,6 +37,8 @@ los nichos que emergen.
 |---|---|---|---|---|---|
 | mecanica-automotriz/fichas-diagnostico | — | ES | profundo | 2026-12-08: 6 keywords nativas × bloque ES + 12 conteos; subejes diésel, transmisión, sensores, diagramas, motos mirados; solo OBD2 (Diagnóstico Certo) con cohorte ≥10 | modo C: re-medir El Mecánico Automotriz (2026-12-15), TodoAprende, Diagnóstico Certo diésel |
 | contabilidad/kit-contable-guatemala | — | ES | superficial | 2026-12-08: apareció por barrido OBD2; Ebookify GT 28/33, MX 8/17 | apareció el 2026-12-08; perforar: avatar contador/emprendedor, otros fiscos (DIAN, SUNAT, AFIP, SII), nóminas/aguinaldo · 2026-12-08 tarde: AR perforado (Formación Práctica ≥47/≥50 Kit Contable Definitivo = tarjeta; Reforma tributaria, Casa Educativa, Skills Illustrated, Mapa Contable sin cohorte); CO (DIAN) y PE (SUNAT) sin oferta infoproducto con cohorte; 2026-12-09 tarde: MX perforado (Andrea 10/20 = tarjeta), CL sin cohorte (solo software); falta ES |
+| salud/materiales-nutricionistas | — | ES | superficial | 2026-12-10: Nutri Listo 14/50 (piso) | apareció por huella el 2026-12-10; perforar: otras profesiones (psicología, kinesiología), país principal |
+| mecanica-automotriz/guias-autos-clasicos | — | ES | superficial | 2026-12-10: Garage Clásico AR 10/27 | apareció por huella el 2026-12-10; perforar: otros modelos/marcas, MX/CO/PE |
 | fichas-tecnicas/aprende-con-guias-profesionales | — | ES | virgen | 2026-12-08: 1 página (1380966491766673, MX), ~1765 ads, fábrica multi-industria | mapear catálogo por ofertas; buscar cuál repite ≥10 con 7+ días |
 | fichas-tecnicas/manuales-visuales-todoaprende | — | ES | virgen | 2026-12-09: TodoAprende (1393907173802691, MX) 15/50 solo con page_ids; «manual visual» ≈49/49 MX; fábrica multi-SKU técnico-sanitaria | apareció el 2026-12-09 (modo C); tarjeta en bandeja; perforar: cuál SKU (urgencias, radiografía, motos) repite ≥10 y precio/entrega por landing |
 | oficios/serie-oficios | — | ES | virgen | 2026-12-08: 1 página (1334674903071850), 138 ads, multi-oficio | observar; ninguna oferta con ≥10 y 7+ días |
@@ -75,6 +77,7 @@ Cada sesión la lee antes de generar keywords y **agrega** las que descubre.
 | `códigos OBD2`, `manual taller motos`, `transmisión automática manual` (ES) | traen scanners, herramientas y concesionarias (ecommerce / autos usados) | `fichas` + materia, `caja automática PDF`; leer el título del creativo |
 | `page_ids` sin keyword en páginas grandes | solo devuelve los 50 más recientes (cohorte invisible) | `page_ids` + keyword angosta del título para ver la cola |
 | `page_ids` solo en una fábrica multi-SKU grande (TodoAprende) | devuelve los 50 más nuevos: 15/50 contra 50/50 real | `page_ids` + la frase del título («manual visual») para ver la cola |
+| `S/ 9` y `plantillas editables` en el bloque ES | `S/ 9` ≈ 1,1 M (retail en inglés); `plantillas editables` lo domina un anunciante de 40 ads de hoy | entregable + tema; `page_ids` para medir |
 | un whale migra de página sin apagar el negocio | contar solo la página madre lo da por muerto | contar también las páginas hermanas de su ficha |
 
 ## Operadores a seguir (modo C)
@@ -107,7 +110,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-12-10 | ES (nube, mañana) | A huella | — | en curso | en curso | — |
+| 2026-12-10 | ES (nube, mañana) | A huella | — | acceso inmediato PDF · plantillas editables · guía paso a paso · te lo envío WhatsApp PDF · planner imprimible · hotmart ebook (+12 huellas por subagente y 16 conteos por page_id) | 2 tarjetas (Nutri Listo 14/50; Garage Clásico AR 10/27); 6 señales | nodos nuevos: salud/materiales-nutricionistas y mecanica-automotriz/guias-autos-clasicos: superficial |
 | 2026-12-09 | ES (nube, tarde) | B perforar (ningún nodo libre >7 días: se perfora contabilidad MX/CL/ES) | contabilidad/kit-contable-guatemala | SAT declaración plantillas (MX) · SII contabilidad PDF (CL) · autónomos modelos Hacienda (ES) · 7 cuadernillos plantillas Excel (+1 conteo por page_id) | 1 tarjeta (Andrea MX, 10/20); 3 señales | contabilidad/kit-contable-guatemala: superficial (MX perforado; CL sin cohorte; ES pendiente) |
 | 2026-12-09 | ES (nube, mañana) | C operadores (tabla vacía: se siguen las re-mediciones de las señales del 12-07/12-08) | mecanica-automotriz + contabilidad (operadores) | 9 conteos por page_id (Manual Electricista, El Mecánico, TodoAprende ×3, Reforma tributaria, Skills Illustrated, Kits Útiles) | 1 tarjeta (TodoAprende MX, ≈49/49); 5 señales | fichas-tecnicas/manuales-visuales-todoaprende: virgen (nodo nuevo) |
 | 2026-12-08 | ES (nube, tarde) | B perforar (ningún nodo libre >7 días: se perfora contabilidad/kit-contable-guatemala con fiscos nuevos) | contabilidad/kit-contable-guatemala | contabilidad PDF · casos contables · nómina plantilla · DIAN declaración (CO) · SUNAT plantillas (PE) · monotributo guía (AR) (+8 conteos por page_id) | 1 tarjeta (Formación Práctica AR, ≥47/≥50); 5 señales | contabilidad/kit-contable-guatemala: superficial (AR perforado; CO, PE sin cohorte; MX/CL pendientes) |
