@@ -107,6 +107,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-10 | ES (nube, mañana) | A huella | — | en curso | en curso | — |
 | 2026-12-09 | ES (nube, tarde) | B perforar (ningún nodo libre >7 días: se perfora contabilidad MX/CL/ES) | contabilidad/kit-contable-guatemala | SAT declaración plantillas (MX) · SII contabilidad PDF (CL) · autónomos modelos Hacienda (ES) · 7 cuadernillos plantillas Excel (+1 conteo por page_id) | 1 tarjeta (Andrea MX, 10/20); 3 señales | contabilidad/kit-contable-guatemala: superficial (MX perforado; CL sin cohorte; ES pendiente) |
 | 2026-12-09 | ES (nube, mañana) | C operadores (tabla vacía: se siguen las re-mediciones de las señales del 12-07/12-08) | mecanica-automotriz + contabilidad (operadores) | 9 conteos por page_id (Manual Electricista, El Mecánico, TodoAprende ×3, Reforma tributaria, Skills Illustrated, Kits Útiles) | 1 tarjeta (TodoAprende MX, ≈49/49); 5 señales | fichas-tecnicas/manuales-visuales-todoaprende: virgen (nodo nuevo) |
 | 2026-12-08 | ES (nube, tarde) | B perforar (ningún nodo libre >7 días: se perfora contabilidad/kit-contable-guatemala con fiscos nuevos) | contabilidad/kit-contable-guatemala | contabilidad PDF · casos contables · nómina plantilla · DIAN declaración (CO) · SUNAT plantillas (PE) · monotributo guía (AR) (+8 conteos por page_id) | 1 tarjeta (Formación Práctica AR, ≥47/≥50); 5 señales | contabilidad/kit-contable-guatemala: superficial (AR perforado; CO, PE sin cohorte; MX/CL pendientes) |
