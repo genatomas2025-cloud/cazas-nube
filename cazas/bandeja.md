@@ -26,6 +26,13 @@ histórico.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-11 (tarde): nada que pase la vara; se barrió guías de autos clásicos, manual visual TodoAprende, manual taller PDF, restaurar motor.
+
+**Señales del día ES (2026-12-11, tarde):**
+- Mecánica sin Secretos (page 1371957812677060, USD): 12/22 con 7+ d, 12 fechas de hace 9-14 d; títulos vacíos, oferta y país no identificables por API: verificar en la PC (posible tarjeta).
+- Garage Clásico (AR): 10/46, sin cambios; TodoAprende «manual visual» (MX): 49/49, todo de hace 14-32 d; ya son tarjetas.
+- EducaTech (page 696582943532474): 7/30, multi-oferta («pack $5», amparo, avalúos); Estudio Faro (page 1218325424707714): 7/30, «Expertos en…» multi-rubro tipo agencia; sin cohorte.
+
 ES 2026-12-11 (mañana): nada que pase la vara; se barrió Aprende con Guías Profesionales (MX), Serie Oficios, planeaciones docentes pdf, kit enfermería pdf.
 
 **Señales del día ES (2026-12-11, mañana):**
