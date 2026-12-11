@@ -26,6 +26,14 @@ histórico.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-11 (mañana): nada que pase la vara; se barrió Aprende con Guías Profesionales (MX), Serie Oficios, planeaciones docentes pdf, kit enfermería pdf.
+
+**Señales del día ES (2026-12-11, mañana):**
+- Aprende con Guías Profesionales (page 1380966491766673, MX): 265 activos, solo 1 con 7+ d en «ejercicios resueltos»; fábrica que rota SKUs cada pocos días, sin cohorte.
+- Serie Oficios (page 1334674903071850): 160 activos, todo de hace <2,4 d (refrigeración, aires, cerrajería «desde cero»); madura 12-14, re-medir.
+- Tarjetas de Enfermería (page 1548448715008032, USD): 14 ads «100 Tarjetas para consultar en 3 segundos», 1 con 7+ d, 12 de los últimos 4 d; madura ~12-14, re-medir.
+- TIZA Planeaciones Docentes (page 1548331911689003, CO): 8 ads, el más viejo hace 5,2 d; sin cohorte, re-medir 12-14.
+
 ### 🎯 «Packs a $99 MXN por profesión/oficio» (+25 plantillas Excel, +100 formatos para obra, Kit Jurídico, Kit Psicología, +4.000 archivos de nutrición…) — Media Center México MX · `packs-low-ticket/media-center-mexico` (nodo nuevo) · 2026-12-10 · sesión ES (tarde)
 - **Qué es:** biblioteca de packs digitales a «$99» MXN (~US$5) por profesión: plantillas Excel, formatos editables, libros PDF, tests y «cursos en video»; un SKU por rubro (jurídico, psicología, nutrición, obra, emprendedores, marketing). Página de empresa, sin persona en los títulos.
 - **Por qué es ganador:** cohorte 7+ **≥ 22 / 107 activos en MX** (piso; 12 solo con «Formatos editables») · ≥ 12 fechas de creación, de hace ~77 d hasta hoy (15 ads nuevos hoy de Kit Jurídico) · molde de precio único repetido en 12+ SKUs · por SKU ninguno llega solo a 10: gana la página.
