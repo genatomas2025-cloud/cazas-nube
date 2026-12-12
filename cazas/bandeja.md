@@ -26,6 +26,14 @@ histórico.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-12 (mañana): nada que pase la vara; se re-midió Kit Nutri Pro, Cuentas Claras, El Mecánico Automotriz, Mecánica sin Secretos.
+
+**Señales del día ES (2026-12-12, mañana):**
+- Kit Nutri Pro (page 1539654119224796): 9/33 con 7+ d (9 ads de la tanda del 12-07, hace 7,0 d); a un ad de la vara, misma oferta que Nutri Listo; re-medir 12-13.
+- Mecánica sin Secretos (page 1371957812677060, USD): 12/22 con 7+ d, 4 fechas, 10 ads nuevos de hace 1,3 d; sigue sin título/copy en la API: verificar en la PC qué vende y en qué país (posible tarjeta).
+- Cuentas Claras (page 1471543899379249, ES-España): 1/22; 16 ads creados hace ~1 d; re-medir 12-14/15.
+- El Mecánico Automotriz (page 1069508576236874): 0/50 (est. 93), el más viejo hace 4 d; re-medir 12-15.
+
 ES 2026-12-11 (tarde): nada que pase la vara; se barrió guías de autos clásicos, manual visual TodoAprende, manual taller PDF, restaurar motor.
 
 **Señales del día ES (2026-12-11, tarde):**
