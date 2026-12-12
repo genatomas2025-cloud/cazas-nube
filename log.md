@@ -20,3 +20,4 @@
 
 ## [2026-12-11] caza-auto | ES B perforar autos-clasicos + todoaprende (tarde) → 0 candidatos a bandeja
 ## [2026-12-12] caza-auto | ES C agenda re-mediciones → 0 candidatos a bandeja
+## [2026-12-12] caza-auto | ES B perforar salud/materiales-nutricionistas (tarde) → 1 candidatos a bandeja

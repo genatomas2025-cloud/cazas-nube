@@ -26,6 +26,21 @@ histórico.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «200 preguntas para tus sesiones» (kit de psicología imprimible, $16.990 ARS) — Recursos psicología AR · `salud/materiales-nutricionistas` (subeje psicología) · 2026-12-12 · sesión ES (tarde)
+- **Qué es:** kit PDF imprimible de 126/200 preguntas para sesiones de psicólogos, a $16.990 ARS (~US$13-17). Página de marca genérica, sin persona en los títulos.
+- **Por qué es ganador:** cohorte 7+ **≥35 / 57 activos en AR** (piso) · ≥3 fechas de creación (~11-28, ~11-30, hasta hace 1 d) · un solo mensaje repetido en decenas de creativos · operador vivo.
+- **Qué hacer:** modelar tal cual: kit de preguntas/fichas para consulta · destino: mercado hispano (otra moneda/precio) u otro que elijas al revisar · ángulo: «imprimilo hoy y usalo mañana en sesión».
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&view_all_page_id=1476152828907399&search_type=page&media_type=all
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir (checkout o WhatsApp, upsells). Snapshots: https://www.facebook.com/ads/library/?id=1719511756272251 · https://www.facebook.com/ads/library/?id=2205675293404080
+- Score 3/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API, snapshot no verificado desde la nube.
+
+**Señales del día ES (2026-12-12, tarde):**
+- Educa Mentes (page 670447516146943): 20 ads «Mega Kit TCC en PDF» todos de hace ~1,7 d; sin cohorte, re-medir 12-15.
+- Atril Estudio (page 1282575998279080): ≥25 ads «220 fichas del DSM-5-TR en mapas», de hace 1-4 d; Mentalimon (page 937628419441570, PEN): ≥19 ads TCC/Lacan de hoy; re-medir 12-16.
+- Material Premium (page 1244160118784645): 7 ads «+160 recursos consulta infantil» de hace ~1,5 d; sin cohorte.
+- Fisioterapia y odontología: solo clínicas y físicos (fascitis plantar); OdontoPocket 1 ad.
+
 ES 2026-12-12 (mañana): nada que pase la vara; se re-midió Kit Nutri Pro, Cuentas Claras, El Mecánico Automotriz, Mecánica sin Secretos.
 
 **Señales del día ES (2026-12-12, mañana):**
