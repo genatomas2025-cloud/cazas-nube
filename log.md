@@ -23,3 +23,4 @@
 ## [2026-12-12] caza-auto | ES B perforar salud/materiales-nutricionistas (tarde) → 1 candidatos a bandeja
 
 ## [2026-12-13] caza-auto | ES lint de la cola → 0 candidatos a bandeja
+## [2026-12-13] caza-auto | ES lint de la cola (tarde, ya hecho en la mañana; sin cambios) → 0 candidatos a bandeja
