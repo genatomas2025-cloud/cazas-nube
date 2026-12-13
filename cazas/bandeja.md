@@ -26,6 +26,8 @@ histórico.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-13 (domingo): lint de la cola, sin caza; nada que pase la vara. Pendiente a re-medir: Kit Nutri Pro (vence 12-13), El Mecánico Automotriz (12-15).
+
 ### 🎯 «200 preguntas para tus sesiones» (kit de psicología imprimible, $16.990 ARS) — Recursos psicología AR · `salud/materiales-nutricionistas` (subeje psicología) · 2026-12-12 · sesión ES (tarde)
 - **Qué es:** kit PDF imprimible de 126/200 preguntas para sesiones de psicólogos, a $16.990 ARS (~US$13-17). Página de marca genérica, sin persona en los títulos.
 - **Por qué es ganador:** cohorte 7+ **≥35 / 57 activos en AR** (piso) · ≥3 fechas de creación (~11-28, ~11-30, hasta hace 1 d) · un solo mensaje repetido en decenas de creativos · operador vivo.
