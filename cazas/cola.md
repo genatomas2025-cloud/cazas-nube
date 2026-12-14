@@ -39,6 +39,7 @@ los nichos que emergen.
 | contabilidad/kit-contable-guatemala | — | ES | superficial | 2026-12-08: apareció por barrido OBD2; Ebookify GT 28/33, MX 8/17 | apareció el 2026-12-08; perforar: avatar contador/emprendedor, otros fiscos (DIAN, SUNAT, AFIP, SII), nóminas/aguinaldo · 2026-12-08 tarde: AR perforado (Formación Práctica ≥47/≥50 Kit Contable Definitivo = tarjeta; Reforma tributaria, Casa Educativa, Skills Illustrated, Mapa Contable sin cohorte); CO (DIAN) y PE (SUNAT) sin oferta infoproducto con cohorte; 2026-12-09 tarde: MX perforado (Andrea 10/20 = tarjeta), CL sin cohorte (solo software); falta ES |
 | salud/materiales-nutricionistas | — | ES | superficial | 2026-12-10: Nutri Listo 14/50 (piso) | apareció por huella el 2026-12-10; perforar: otras profesiones (psicología, kinesiología), país principal |
 | mecanica-automotriz/guias-autos-clasicos | — | ES | superficial | 2026-12-10: Garage Clásico AR 10/27 | apareció por huella el 2026-12-10; perforar: otros modelos/marcas, MX/CO/PE |
+| desarrollo-personal/pdfs-s8-peru | — | ES | superficial | 2026-12-14: Apex Latino (764341140091396, PE) ≥29/105; SKUs oratoria ≈10, mente ≈8, hábitos 5, lectura 5 | apareció por huella el 2026-12-14; tarjeta en bandeja; perforar: oratoria/hábitos en otros países (MX, CO, CL), otros operadores de PDF a precio piso |
 | packs-low-ticket/media-center-mexico | — | ES | virgen | 2026-12-10 tarde: Media Center México (102603028861491, MX) ≥22/107; packs $99 MXN multi-rubro | apareció por perforar; tarjeta en bandeja; perforar: qué entrega, SKUs por rubro, otras páginas del mismo molde |
 | fichas-tecnicas/aprende-con-guias-profesionales | — | ES | superficial | 2026-12-08: 1 página (1380966491766673, MX), ~1765 ads, fábrica multi-industria | mapear catálogo por ofertas; buscar cuál repite ≥10 con 7+ días |
 | fichas-tecnicas/manuales-visuales-todoaprende | — | ES | virgen | 2026-12-09: TodoAprende (1393907173802691, MX) 15/50 solo con page_ids; «manual visual» ≈49/49 MX; fábrica multi-SKU técnico-sanitaria | apareció el 2026-12-09 (modo C); tarjeta en bandeja; perforar: cuál SKU (urgencias, radiografía, motos) repite ≥10 y precio/entrega por landing |
@@ -84,6 +85,8 @@ Cada sesión la lee antes de generar keywords y **agrega** las que descubre.
 | `page_ids` solo en Media Center México (107 activos) | devuelve los 50 más nuevos: 0 con 7+ d contra ≥22 real | `page_ids` + keyword del título (`Formatos editables`, `Libros pdf`, `Kit psicología`) |
 | `guía reparación clásico`, `autos clásicos manual`, `restaurar motor guía` en el bloque ES | autos usados, concesionarias y páginas francesas (EUR) | nombre del modelo + `como el primer día`; `page_ids` |
 | `page_ids` + subconjunto de países (Mecánica sin Secretos) | devuelve los mismos ads: el filtro de país no separa países | no sirve para saber el país; verificar en la PC |
+| `pdf descarga inmediata` en el bloque ES | 50 ads de las últimas 4 d (3098 est.), cohorte invisible | sirve para nombres; medir con `page_ids` + keyword angosta (`método`, `guía`, `mente`) |
+| `page_ids` solo en Apex Latino (105 activos) | devuelve los 50 más nuevos: 0 con 7+ d | `page_ids` + keyword de títulos viejos (`método`, `mente`) |
 | un whale migra de página sin apagar el negocio | contar solo la página madre lo da por muerto | contar también las páginas hermanas de su ficha |
 
 ## Operadores a seguir (modo C)
@@ -116,7 +119,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-12-14 | ES (nube, mañana) | A huella | — | en curso | en curso | — |
+| 2026-12-14 | ES (nube, mañana) | A huella | — | pdf descarga inmediata (+11 conteos por page_id con S/8 · guía · método · mente · libro · animado) | 1 tarjeta (Apex Latino PE, ≥29/105); 4 señales | nodo nuevo desarrollo-personal/pdfs-s8-peru: superficial |
 | 2026-12-13 | ES (nube, mañana) | lint de la cola | todos los nodos ES | — (domingo, sin caza) | 0 tarjetas; ningún nodo >30 días, ningún 🟡 vencido; re-mediciones: Kit Nutri Pro vence hoy 12-13, El Mecánico Automotriz 12-15 | nodos sin cambio de estado |
 | 2026-12-12 | ES (nube, tarde) | B perforar (ningún nodo libre >7 días: se perfora salud/materiales-nutricionistas, subeje psicología/odontología/fisio) | salud/materiales-nutricionistas | plantillas fisioterapia · kit odontología pdf · kit psicología pdf (+7 conteos por page_id) | 1 tarjeta (Recursos psicología AR, ≥35/57); 4 señales | salud/materiales-nutricionistas: superficial (psicología AR con cohorte; fisio y odonto sin infoproducto; falta kinesiología/enfermería por país) |
 | 2026-12-12 | ES (nube, mañana) | C agenda (re-mediciones) | Cuentas Claras, Kit Nutri Pro, El Mecánico Automotriz, Mecánica sin Secretos | 4 conteos por page_id × 9 países (+2 por subconjunto de país) | 0 tarjetas; 4 señales: Kit Nutri Pro 9/33, Mecánica sin Secretos 12/22 sin oferta identificable | nodos sin cambio de estado; Kit Nutri Pro re-medir 12-13 |

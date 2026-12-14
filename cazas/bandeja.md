@@ -26,6 +26,21 @@ histórico.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «PDFs de bolsillo a S/8» (oratoria, hábitos, lectura, mente) — Apex Latino PE · `desarrollo-personal/pdfs-s8-peru` (nodo nuevo) · 2026-12-14 · sesión ES (mañana)
+- **Qué es:** biblioteca de manuales/guías PDF a **S/8** (~US$2) en Perú, un SKU por habilidad blanda: oratoria («Habla en público sin nervios», «Nunca más te quedes en blanco»), hábitos («Método japonés de 7 pasos»), lectura, calma mental, abogacía. Página de marca genérica, sin persona en los títulos.
+- **Por qué es ganador:** cohorte 7+ **≥29 / 105 activos en PE** (piso) · ≥15 fechas de creación, de hace ~22 d hasta hoy (4 ads nuevos hoy) · el molde «S/8 por habilidad» se repite en 8+ SKUs, el de oratoria solo suma ≈10.
+- **Qué hacer:** modelar el molde «PDF de bolsillo a precio piso» con 1-2 habilidades (oratoria, hábitos), sin los SKUs de relaciones (excluidos) · destino: mercado hispano con otra moneda/precio u otro que elijas al revisar · ángulo: «el manual que lees en una tarde por menos que un café».
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PE&view_all_page_id=764341140091396&search_type=page&media_type=all
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir (checkout o WhatsApp, upsells). Snapshots: https://www.facebook.com/ads/library/?id=1521410634387826 · https://www.facebook.com/ads/library/?id=1996531591323583
+- Score 3/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API, snapshot no verificado desde la nube.
+
+**Señales del día ES (2026-12-14, mañana):**
+- Studio Facile (page 1232011766670582, USD/MXN/EUR): 66 activos, libros ilustrados «guía visual / animado + 2 regalos» (aerotermia, AutoCAD, detailing, psiquiatría); 7 con 7+ d confirmados y ~30 de la tanda del 12-08/09 que madura; mezcla Biblia ilustrada (excluido): re-medir 12-16.
+- Cancha Lista (page 1441695705702939): 15 ads «500 sesiones de fútbol en PDF» de hace <1,3 d; sin cohorte, re-medir 12-18.
+- PDF Digital (page 247705898418163, CLP): 14 ads de packs («Pack psicólogos», «Pack TEL») de hoy; sin cohorte. Valentina Rojas (CL): pack «132 libros» 3/11, compilación de terceros.
+- Plano Fuerte (page 1515170665010703): 4 ads «planos de herrería con medidas» de hace <2 d; sin cohorte.
+
 ES 2026-12-13 (domingo): lint de la cola, sin caza; nada que pase la vara. Pendiente a re-medir: Kit Nutri Pro (vence 12-13), El Mecánico Automotriz (12-15).
 
 ### 🎯 «200 preguntas para tus sesiones» (kit de psicología imprimible, $16.990 ARS) — Recursos psicología AR · `salud/materiales-nutricionistas` (subeje psicología) · 2026-12-12 · sesión ES (tarde)
