@@ -116,6 +116,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-14 | ES (nube, mañana) | A huella | — | en curso | en curso | — |
 | 2026-12-13 | ES (nube, mañana) | lint de la cola | todos los nodos ES | — (domingo, sin caza) | 0 tarjetas; ningún nodo >30 días, ningún 🟡 vencido; re-mediciones: Kit Nutri Pro vence hoy 12-13, El Mecánico Automotriz 12-15 | nodos sin cambio de estado |
 | 2026-12-12 | ES (nube, tarde) | B perforar (ningún nodo libre >7 días: se perfora salud/materiales-nutricionistas, subeje psicología/odontología/fisio) | salud/materiales-nutricionistas | plantillas fisioterapia · kit odontología pdf · kit psicología pdf (+7 conteos por page_id) | 1 tarjeta (Recursos psicología AR, ≥35/57); 4 señales | salud/materiales-nutricionistas: superficial (psicología AR con cohorte; fisio y odonto sin infoproducto; falta kinesiología/enfermería por país) |
 | 2026-12-12 | ES (nube, mañana) | C agenda (re-mediciones) | Cuentas Claras, Kit Nutri Pro, El Mecánico Automotriz, Mecánica sin Secretos | 4 conteos por page_id × 9 países (+2 por subconjunto de país) | 0 tarjetas; 4 señales: Kit Nutri Pro 9/33, Mecánica sin Secretos 12/22 sin oferta identificable | nodos sin cambio de estado; Kit Nutri Pro re-medir 12-13 |
