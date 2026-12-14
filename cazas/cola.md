@@ -41,6 +41,8 @@ los nichos que emergen.
 | mecanica-automotriz/guias-autos-clasicos | — | ES | superficial | 2026-12-10: Garage Clásico AR 10/27 | apareció por huella el 2026-12-10; perforar: otros modelos/marcas, MX/CO/PE |
 | desarrollo-personal/pdfs-s8-peru | — | ES | superficial | 2026-12-14: Apex Latino (764341140091396, PE) ≥29/105; SKUs oratoria ≈10, mente ≈8, hábitos 5, lectura 5 | apareció por huella el 2026-12-14; tarjeta en bandeja; perforar: oratoria/hábitos en otros países (MX, CO, CL), otros operadores de PDF a precio piso |
 | packs-low-ticket/media-center-mexico | — | ES | virgen | 2026-12-10 tarde: Media Center México (102603028861491, MX) ≥22/107; packs $99 MXN multi-rubro | apareció por perforar; tarjeta en bandeja; perforar: qué entrega, SKUs por rubro, otras páginas del mismo molde |
+| educacion/guias-dibujadas-fenix | — | ES | superficial | 2026-12-14: Fenix Library (1455853117614278) oratoria 13/13, ≈1089 est. multi-SKU (peritaje, luminotecnia, calderas, FTTH, griego); tarjeta en bandeja | apareció por perforar oratoria el 2026-12-14; perforar: qué SKU repite ≥10 aparte de oratoria, país principal, precio |
+| educacion/fichas-estudio-derecho-farmacologia | — | ES | superficial | 2026-12-14: Estantería Digital (1428024453721613) ≥18/59 (piso); farmacología 6, derecho el resto; tarjeta en bandeja | apareció el 2026-12-14; perforar: otras carreras (psicología, medicina, contabilidad), otros operadores de apuntes en AR/CL/MX |
 | fichas-tecnicas/aprende-con-guias-profesionales | — | ES | superficial | 2026-12-08: 1 página (1380966491766673, MX), ~1765 ads, fábrica multi-industria | mapear catálogo por ofertas; buscar cuál repite ≥10 con 7+ días |
 | fichas-tecnicas/manuales-visuales-todoaprende | — | ES | virgen | 2026-12-09: TodoAprende (1393907173802691, MX) 15/50 solo con page_ids; «manual visual» ≈49/49 MX; fábrica multi-SKU técnico-sanitaria | apareció el 2026-12-09 (modo C); tarjeta en bandeja; perforar: cuál SKU (urgencias, radiografía, motos) repite ≥10 y precio/entrega por landing |
 | oficios/serie-oficios | — | ES | virgen | 2026-12-08: 1 página (1334674903071850), 138 ads, multi-oficio | observar; ninguna oferta con ≥10 y 7+ días |
@@ -87,6 +89,8 @@ Cada sesión la lee antes de generar keywords y **agrega** las que descubre.
 | `page_ids` + subconjunto de países (Mecánica sin Secretos) | devuelve los mismos ads: el filtro de país no separa países | no sirve para saber el país; verificar en la PC |
 | `pdf descarga inmediata` en el bloque ES | 50 ads de las últimas 4 d (3098 est.), cohorte invisible | sirve para nombres; medir con `page_ids` + keyword angosta (`método`, `guía`, `mente`) |
 | `page_ids` solo en Apex Latino (105 activos) | devuelve los 50 más nuevos: 0 con 7+ d | `page_ids` + keyword de títulos viejos (`método`, `mente`) |
+| `oratoria pdf` en el bloque ES | cursos en vivo/presenciales (CEOP, Mogran, ICDP) mezclados con PDFs; tanda de 12 ads de hoy | `page_ids` + `hablar público`; leer el título del creativo |
+| `hábitos guía pdf` en el bloque ES | todo suplementos/salud y fábricas de hoy (Aprendia, 148 Trampas) | `page_ids` + keyword de título |
 | un whale migra de página sin apagar el negocio | contar solo la página madre lo da por muerto | contar también las páginas hermanas de su ficha |
 
 ## Operadores a seguir (modo C)
@@ -119,7 +123,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-12-14 | ES (nube, tarde) | B perforar (ningún nodo libre >7 días: se perfora packs-low-ticket/media-center-mexico y desarrollo-personal/pdfs-s8-peru) | media-center-mexico + pdfs-s8-peru | en curso | en curso | en curso |
+| 2026-12-14 | ES (nube, tarde) | B perforar (ningún nodo libre >7 días: se perfora packs-low-ticket/media-center-mexico y desarrollo-personal/pdfs-s8-peru) | media-center-mexico + pdfs-s8-peru | oratoria pdf · hábitos guía pdf · Formatos editables (page_ids MX) · hablar público (page_ids) · fichas farmacología (page_ids) (+3 conteos por page_id) | 2 tarjetas (Fenix Library 13/13 oratoria; Estantería Digital ≥18/59); 4 señales | pdfs-s8-peru: superficial (oratoria otro operador: Fenix; hábitos sin cohorte); media-center-mexico: virgen→superficial (Kit Jurídico 13 de <2 d) |
 | 2026-12-14 | ES (nube, mañana) | A huella | — | pdf descarga inmediata (+11 conteos por page_id con S/8 · guía · método · mente · libro · animado) | 1 tarjeta (Apex Latino PE, ≥29/105); 4 señales | nodo nuevo desarrollo-personal/pdfs-s8-peru: superficial |
 | 2026-12-13 | ES (nube, mañana) | lint de la cola | todos los nodos ES | — (domingo, sin caza) | 0 tarjetas; ningún nodo >30 días, ningún 🟡 vencido; re-mediciones: Kit Nutri Pro vence hoy 12-13, El Mecánico Automotriz 12-15 | nodos sin cambio de estado |
 | 2026-12-12 | ES (nube, tarde) | B perforar (ningún nodo libre >7 días: se perfora salud/materiales-nutricionistas, subeje psicología/odontología/fisio) | salud/materiales-nutricionistas | plantillas fisioterapia · kit odontología pdf · kit psicología pdf (+7 conteos por page_id) | 1 tarjeta (Recursos psicología AR, ≥35/57); 4 señales | salud/materiales-nutricionistas: superficial (psicología AR con cohorte; fisio y odonto sin infoproducto; falta kinesiología/enfermería por país) |

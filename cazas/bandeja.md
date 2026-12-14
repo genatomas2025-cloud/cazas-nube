@@ -26,6 +26,30 @@ histórico.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Guías dibujadas de ~55 páginas por oficio y examen» (oratoria, peritaje, luminotecnia, calderas, FTTH) — Fenix Library · `desarrollo-personal/pdfs-s8-peru` (perforación oratoria) · 2026-12-14 · sesión ES (tarde)
+- **Qué es:** biblioteca de guías PDF «con dibujos» de 55-59 páginas, una por oficio/examen (hablar en público, peritaje de edificación, luminotecnia, carné de calderas, instalador FTTH, griego II para la PAU). Página de marca genérica, sin persona en los títulos. Moneda USD, temas de España; país principal no identificable por API.
+- **Por qué es ganador:** cohorte 7+ **13/13 en oratoria** («Hablar en público: 55 páginas», «con dibujos», «en reuniones»), todos creados ~12-04 (hace 10,4 d; tanda única) · la página tiene ≥5 tandas de creación y ads de hoy (operador vivo), ~1089 est., con un molde repetido en 6+ SKUs.
+- **Qué hacer:** modelar el molde «guía dibujada de ~55 páginas + mira la página X antes de presentar» con 1-2 temas (oratoria, oficios) · destino: mercado hispano u otro que elijas al revisar · ángulo: «hojeá las páginas antes de comprar».
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ES&view_all_page_id=1455853117614278&search_type=page&media_type=all
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir (checkout o WhatsApp, upsells). Snapshots: https://www.facebook.com/ads/library/?id=1187328240314514 · https://www.facebook.com/ads/library/?id=1289525923396459
+- Score 3/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API, snapshot no verificado desde la nube.
+
+### 🎯 «Fichas y cuadros de estudio de derecho y farmacología» ($19.990 ARS «5 libros de derecho») — Estantería Digital · `salud/materiales-nutricionistas` (vecino: estudio) · 2026-12-14 · sesión ES (tarde)
+- **Qué es:** apuntes/fichas en PDF para estudiantes: derecho (laboral, sociedades, penal juvenil, prueba digital, «5 libros por $19.990») y enfermería («farmacología en 62 fichas para imprimir»). Marca genérica, sin persona.
+- **Por qué es ganador:** cohorte 7+ **≥18 / 59 activos** (piso, 50 devueltos) · ≥12 fechas de creación de 11-29 a hoy · farmacología sola ya suma 6 con 7+ d; ads de hoy sobre la reforma/ley nueva (operador vivo).
+- **Qué hacer:** modelar «fichas por materia + actualizado a la ley nueva» · destino: mercado hispano (otra carrera/país) u otro que elijas al revisar · ángulo: «llegá a la mesa de final con el régimen ordenado».
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&view_all_page_id=1428024453721613&search_type=page&media_type=all
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir (checkout o WhatsApp, upsells). Snapshots: https://www.facebook.com/ads/library/?id=1694163188974525 · https://www.facebook.com/ads/library/?id=964453706748786
+- Score 3/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API, snapshot no verificado desde la nube.
+
+**Señales del día ES (2026-12-14, tarde):**
+- Media Center México (page 102603028861491): SKU nuevo «Kit Jurídico 2027 por $99» con 13 ads de hace <2 d; nutrición ~8 de hace 4-5 d; re-medir 12-17.
+- Aprendia (familia de páginas «Guías visuales», «Aprende Más», «Guías Técnicas», «Aprende Hoy», MXN): fichas de 49/54 por tema, todo de hace <4 d; misma fábrica que Aprende con Guías Profesionales, varias de pareja (excluido).
+- 148 Trampas Mentales (page 1563931123461678): 4 activos, 2 con 7+ d; sin cohorte. Saber Digital (page 605468989316087): 7 ads «Enviar mensaje» de hoy, sin cohorte.
+- Oratoria: Apex Latino (PE) sin cambios; EconoCursos, CEOP y Talleres Mogran son cursos en vivo (no pasan el gate).
+
 ### 🎯 «PDFs de bolsillo a S/8» (oratoria, hábitos, lectura, mente) — Apex Latino PE · `desarrollo-personal/pdfs-s8-peru` (nodo nuevo) · 2026-12-14 · sesión ES (mañana)
 - **Qué es:** biblioteca de manuales/guías PDF a **S/8** (~US$2) en Perú, un SKU por habilidad blanda: oratoria («Habla en público sin nervios», «Nunca más te quedes en blanco»), hábitos («Método japonés de 7 pasos»), lectura, calma mental, abogacía. Página de marca genérica, sin persona en los títulos.
 - **Por qué es ganador:** cohorte 7+ **≥29 / 105 activos en PE** (piso) · ≥15 fechas de creación, de hace ~22 d hasta hoy (4 ads nuevos hoy) · el molde «S/8 por habilidad» se repite en 8+ SKUs, el de oratoria solo suma ≈10.
