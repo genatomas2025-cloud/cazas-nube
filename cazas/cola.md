@@ -119,6 +119,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-14 | ES (nube, tarde) | B perforar (ningún nodo libre >7 días: se perfora packs-low-ticket/media-center-mexico y desarrollo-personal/pdfs-s8-peru) | media-center-mexico + pdfs-s8-peru | en curso | en curso | en curso |
 | 2026-12-14 | ES (nube, mañana) | A huella | — | pdf descarga inmediata (+11 conteos por page_id con S/8 · guía · método · mente · libro · animado) | 1 tarjeta (Apex Latino PE, ≥29/105); 4 señales | nodo nuevo desarrollo-personal/pdfs-s8-peru: superficial |
 | 2026-12-13 | ES (nube, mañana) | lint de la cola | todos los nodos ES | — (domingo, sin caza) | 0 tarjetas; ningún nodo >30 días, ningún 🟡 vencido; re-mediciones: Kit Nutri Pro vence hoy 12-13, El Mecánico Automotriz 12-15 | nodos sin cambio de estado |
 | 2026-12-12 | ES (nube, tarde) | B perforar (ningún nodo libre >7 días: se perfora salud/materiales-nutricionistas, subeje psicología/odontología/fisio) | salud/materiales-nutricionistas | plantillas fisioterapia · kit odontología pdf · kit psicología pdf (+7 conteos por page_id) | 1 tarjeta (Recursos psicología AR, ≥35/57); 4 señales | salud/materiales-nutricionistas: superficial (psicología AR con cohorte; fisio y odonto sin infoproducto; falta kinesiología/enfermería por país) |
