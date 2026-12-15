@@ -26,6 +26,14 @@ histórico.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-15 (tarde): nada que pase la vara; se barrió enfermería fichas, kinesiología guía pdf, apuntes enfermería, Fenix Library, Aprende Profesional.
+
+**Señales del día ES (2026-12-15, tarde):**
+- Aprende Profesional (1446593095195719, MX): 1 / 50 (piso, 137 est.) con 7+ d; fábrica multi-SKU («54 fichas para…», «100 ejercicios resueltos») sin SKU ≥10; molde igual a Aprendia / Aprende con Guías.
+- Fenix Library (1455853117614278): todo creado en las últimas 48 h (50/50 de <2 d; ITC-BT-52, radiotelefonía de avión, encargado de equipo ≥10 c/u pero sin 7+ d); re-medir en 7 días.
+- Atlas de Puntos Gatillo (1629106560276599, kinesiología): 7 ads de ~1,3 d, 120 fichas; no llega a la vara.
+- Psicología en Fichas (1540829835773305, «220 fichas DSM-5-TR», USD) y Editorial Bialu (PE, «Farmacología en Fichas a S/ 10»): lanzamientos de hoy, sin cohorte; re-medir en 7 días.
+
 ES 2026-12-15: nada que pase la vara; se barrió TodoAprende (manual visual), Serie Oficios, manual mecánico automotriz, tapizar guía PDF.
 
 **Señales del día ES (2026-12-15):**
