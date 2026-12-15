@@ -88,6 +88,7 @@ Cada sesión la lee antes de generar keywords y **agrega** las que descubre.
 | `guía reparación clásico`, `autos clásicos manual`, `restaurar motor guía` en el bloque ES | autos usados, concesionarias y páginas francesas (EUR) | nombre del modelo + `como el primer día`; `page_ids` |
 | `page_ids` + subconjunto de países (Mecánica sin Secretos) | devuelve los mismos ads: el filtro de país no separa países | no sirve para saber el país; verificar en la PC |
 | `pdf descarga inmediata` en el bloque ES | 50 ads de las últimas 4 d (3098 est.), cohorte invisible | sirve para nombres; medir con `page_ids` + keyword angosta (`método`, `guía`, `mente`) |
+| `manual mecánico automotriz` en el bloque ES | short-dramas y concesionarias (591 est.) | `fichas` + materia; `page_ids` |
 | `page_ids` solo en Apex Latino (105 activos) | devuelve los 50 más nuevos: 0 con 7+ d | `page_ids` + keyword de títulos viejos (`método`, `mente`) |
 | `oratoria pdf` en el bloque ES | cursos en vivo/presenciales (CEOP, Mogran, ICDP) mezclados con PDFs; tanda de 12 ads de hoy | `page_ids` + `hablar público`; leer el título del creativo |
 | `hábitos guía pdf` en el bloque ES | todo suplementos/salud y fábricas de hoy (Aprendia, 148 Trampas) | `page_ids` + keyword de título |
@@ -123,7 +124,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-12-15 | ES (nube, mañana) | B perforar (ningún nodo libre >7 días: se perfora fichas-tecnicas/manuales-visuales-todoaprende y oficios/serie-oficios + re-medición El Mecánico Automotriz) | todoaprende + serie-oficios | en curso | en curso | en curso | en curso |
+| 2026-12-15 | ES (nube, mañana) | B perforar (ningún nodo libre >7 días: se perfora fichas-tecnicas/manuales-visuales-todoaprende y oficios/serie-oficios + re-medición El Mecánico Automotriz) | todoaprende + serie-oficios | manual visual (page_ids) · page_ids Serie Oficios · manual mecánico automotriz · tapizar guía PDF | 0 tarjetas; 3 señales | todoaprende: virgen sin cambios (50/50 piso, ningún SKU ≥10); serie-oficios: observar (0/50 con 7+ d) |
 | 2026-12-14 | ES (nube, tarde) | B perforar (ningún nodo libre >7 días: se perfora packs-low-ticket/media-center-mexico y desarrollo-personal/pdfs-s8-peru) | media-center-mexico + pdfs-s8-peru | oratoria pdf · hábitos guía pdf · Formatos editables (page_ids MX) · hablar público (page_ids) · fichas farmacología (page_ids) (+3 conteos por page_id) | 2 tarjetas (Fenix Library 13/13 oratoria; Estantería Digital ≥18/59); 4 señales | pdfs-s8-peru: superficial (oratoria otro operador: Fenix; hábitos sin cohorte); media-center-mexico: virgen→superficial (Kit Jurídico 13 de <2 d) |
 | 2026-12-14 | ES (nube, mañana) | A huella | — | pdf descarga inmediata (+11 conteos por page_id con S/8 · guía · método · mente · libro · animado) | 1 tarjeta (Apex Latino PE, ≥29/105); 4 señales | nodo nuevo desarrollo-personal/pdfs-s8-peru: superficial |
 | 2026-12-13 | ES (nube, mañana) | lint de la cola | todos los nodos ES | — (domingo, sin caza) | 0 tarjetas; ningún nodo >30 días, ningún 🟡 vencido; re-mediciones: Kit Nutri Pro vence hoy 12-13, El Mecánico Automotriz 12-15 | nodos sin cambio de estado |

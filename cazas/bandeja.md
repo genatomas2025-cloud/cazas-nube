@@ -26,6 +26,14 @@ histórico.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-15: nada que pase la vara; se barrió TodoAprende (manual visual), Serie Oficios, manual mecánico automotriz, tapizar guía PDF.
+
+**Señales del día ES (2026-12-15):**
+- TodoAprende (1393907173802691): 50/50 de 117 (piso), sin SKU ≥10 por título; sin cambios.
+- Serie Oficios (1334674903071850): 0/50 con 7+ d, 155 est., rota SKUs; seguir observando.
+- El Mecánico Automotriz: re-medición del 12-15 no hecha (falta page_id); `tapizar guía PDF` dio 0 solo con ACTIVE.
+
+
 ### 🎯 «Guías dibujadas de ~55 páginas por oficio y examen» (oratoria, peritaje, luminotecnia, calderas, FTTH) — Fenix Library · `desarrollo-personal/pdfs-s8-peru` (perforación oratoria) · 2026-12-14 · sesión ES (tarde)
 - **Qué es:** biblioteca de guías PDF «con dibujos» de 55-59 páginas, una por oficio/examen (hablar en público, peritaje de edificación, luminotecnia, carné de calderas, instalador FTTH, griego II para la PAU). Página de marca genérica, sin persona en los títulos. Moneda USD, temas de España; país principal no identificable por API.
 - **Por qué es ganador:** cohorte 7+ **13/13 en oratoria** («Hablar en público: 55 páginas», «con dibujos», «en reuniones»), todos creados ~12-04 (hace 10,4 d; tanda única) · la página tiene ≥5 tandas de creación y ads de hoy (operador vivo), ~1089 est., con un molde repetido en 6+ SKUs.
