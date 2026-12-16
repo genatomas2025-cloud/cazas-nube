@@ -26,6 +26,22 @@ histórico.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Resúmenes y mapas para concursos públicos de Colombia (Procuraduría, docente, CGP) — Resúmenes Acelerados, Mapas del Derecho, Mapasyresumenes CO · `educacion/fichas-estudio-derecho-farmacologia` · 2026-12-16 · sesión ES (tarde)
+- **Qué es:** PDF de resúmenes/mapas del temario de concursos públicos colombianos («Procuraduría 2027 en 150 páginas», concurso docente, contratación estatal; mapas de laboral, disciplinario y CGP). Precio visible en un operador: COP 31.900 (~USD 8). Páginas sin persona en el nombre.
+- **Por qué es ganador:** 3 páginas hermanas con el mismo molde, cada una sobre la vara: Resúmenes Acelerados **≥24 / 28**, Mapas del Derecho **≥18 / 32**, Mapasyresumenes **≥11 / 38** (cohorte 7+ d; tandas desde el 11-20) · ≥3 fechas de creación y ads nuevos en cada una · el molde se repite en 3 operadores.
+- **Qué hacer:** modelar «el temario del concurso en 150 páginas, pago único» · destino: mercado hispano (CO primero; Perú ya aparece con «Prueba Nacional desde S/ 24») u otro que elijas al revisar · ángulo: «llegá al examen con el temario ordenado, sin leer 3.000 páginas».
+- **Ads Library:** Resúmenes Acelerados https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CO&view_all_page_id=1450425171489936&search_type=page&media_type=all · Mapas del Derecho https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CO&view_all_page_id=1404914672699239&search_type=page&media_type=all · Mapasyresumenes https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CO&view_all_page_id=234866809700963&search_type=page&media_type=all
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir (qué entrega, precio, si el CTA «QUIERO LOS…» abre WhatsApp/lead o checkout). Snapshots: https://www.facebook.com/ads/library/?id=2092558814735918 · https://www.facebook.com/ads/library/?id=1483952547036602
+- Score 3/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API, snapshot no verificado desde la nube. Las páginas pueden ser una misma fábrica (copy idéntico): ninguna cohorte se suma, cada una pasa de 10 sola. País principal no determinado por API; el filtro CO trae ads de las tres.
+
+**Señales del día ES (2026-12-16, tarde):**
+- Cuaderno de Derecho (1426557477213473): 5 / 15 con 7+ d («16 materias de Derecho en tu celular», «800 resúmenes y 800 flashcards», USD); tanda nueva de hoy; re-medir en 7 días.
+- Estudio Faro (1218325424707714): 8 / 28 con 7+ d; agencia «Expertos en material para…» (psicólogos, esteticistas, contabilidad, documentos laborales), sin oferta única; seguir.
+- Psicología (fichas de trastornos): Psicología en Fichas, Atlas de Psicopatología, Trastornos Mentales, Psicología en Mapas, Tu Vida Organizada, Edu market digital: todo de hoy/ayer, molde «200+ fichas»; sin cohorte, re-medir en 7 días.
+- Amo los Resúmenes (104138589198341): 40+ ads de hoy, medicina (apuntes), BRL; sin cohorte.
+- TuempleoPublico.co (775793672285354, CO): 3 ads de 8 d «+400 preguntas para ganar el examen»; Concurso Ilustrado Colombia (1432715636601122): ads de hoy; mismo nicho de concursos, sin cohorte.
+
 ### 🎯 Manuales y diagramas de autos «sin cuota mensual» (+80.000 manuales para mecánicos) — El Mecánico Automotriz · `mecanica-automotriz/fichas-diagnostico` · 2026-12-16 · sesión ES (mañana)
 - **Qué es:** biblioteca digital de manuales y diagramas de fábrica por modelo de auto («busca tu modelo y mira el diagrama», «+80.000 manuales», «sin cuota mensual» = pago único); precio no visible (USD). Página sin persona en el nombre.
 - **Por qué es ganador:** cohorte 7+ **≥31 / 89 activos** (piso: la API devolvió 50) · tanda del 12-07 con 9 d de vida, sigue toda activa tras la re-medición del 12-15 que estaba pendiente · 2ª tanda de 12-11 (≈34 ads, 5 d) con otro mensaje («Diagramas para tu taller») · ≥12 títulos distintos (radio, fusibles, instalar estéreo, «tu modelo, listo para el sábado»).
