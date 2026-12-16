@@ -26,6 +26,23 @@ histórico.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Manuales y diagramas de autos «sin cuota mensual» (+80.000 manuales para mecánicos) — El Mecánico Automotriz · `mecanica-automotriz/fichas-diagnostico` · 2026-12-16 · sesión ES (mañana)
+- **Qué es:** biblioteca digital de manuales y diagramas de fábrica por modelo de auto («busca tu modelo y mira el diagrama», «+80.000 manuales», «sin cuota mensual» = pago único); precio no visible (USD). Página sin persona en el nombre.
+- **Por qué es ganador:** cohorte 7+ **≥31 / 89 activos** (piso: la API devolvió 50) · tanda del 12-07 con 9 d de vida, sigue toda activa tras la re-medición del 12-15 que estaba pendiente · 2ª tanda de 12-11 (≈34 ads, 5 d) con otro mensaje («Diagramas para tu taller») · ≥12 títulos distintos (radio, fusibles, instalar estéreo, «tu modelo, listo para el sábado»).
+- **Qué hacer:** modelar el molde «todos los diagramas de tu modelo en un solo lugar, pago único» · destino: mercado hispano u otro que elijas al revisar · ángulo: «el diagrama que no está en la caja de herramientas». Ojo: producto parecido a Diagnóstico Certo (OBD2) del 12-07, pero oferta y página distintas.
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1069508576236874&search_type=page&media_type=all (país principal no determinado por API; el filtro MX trae los ads «manual garaje»)
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir (qué entrega —PDF o plataforma—, precio, si hay suscripción). Snapshot: https://www.facebook.com/ads/library/?id=1527724839176575
+- Score 2/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API, snapshot no verificado desde la nube. Cohorte creada en 2 tandas (12-07 y 12-11): no hay ads de fechas intermedias, así que el filtro «≥3 fechas distintas» se cumple por ads, no por días.
+
+**Señales del día ES (2026-12-16):**
+- Kit Nutri Pro (1539654119224796): 10 / 35 con 7+ d; llega a la vara pero es la misma oferta que la tarjeta Nutri Listo (12-10): va junta con esa tarjeta (2.º operador, prueba de que el molde se replica); mensaje nuevo «360 planes modelo» y «Láminas para pacientes con GLP-1».
+- Fenix Library (1455853117614278): oratoria baja de 13 a 9 ads con 7+ d (de 9 activos con «hablar público»); bajó de la vara, la tarjeta del 12-14 queda en 9/9.
+- Apex Latino (764341140091396, PE): ≥28 / 34 con «método» (S/ 8), estable; también corre finanzas y humor social, tandas de hoy.
+- Media Center México (102603028861491): ≥16 / 41 con 7+ d solo en MX; Kit Jurídico 2027 ($99) con 13 ads de 5 d, madura el 12-18: re-medir.
+- Estantería Digital (1428024453721613): 8 / 21 con «derecho» (sociedades, laboral); tanda nueva del 12-15 sobre sucesiones.
+- Cuentas Claras (1471543899379249, ES-España): 5 / 14 con 7+ d (pack 7 cuadernos 2027); tanda de test/lead magnet de hace 1,6 d; no llega.
+
 ES 2026-12-15 (tarde): nada que pase la vara; se barrió enfermería fichas, kinesiología guía pdf, apuntes enfermería, Fenix Library, Aprende Profesional.
 
 **Señales del día ES (2026-12-15, tarde):**

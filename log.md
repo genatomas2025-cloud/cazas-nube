@@ -29,3 +29,4 @@
 ## [2026-12-14] caza-auto | ES B perforar pdfs-s8-peru + media-center-mexico (tarde) → 2 candidatos a bandeja
 ## [2026-12-15] caza-auto | ES B perforar todoaprende + serie-oficios → 0 candidatos a bandeja
 ## [2026-12-15] caza-auto | ES B perforar nutricionistas (enfermería/kinesiología) + Fenix (tarde) → 0 candidatos a bandeja
+## [2026-12-16] caza-auto | ES C operadores (re-mediciones) → 1 candidatos a bandeja
