@@ -26,6 +26,14 @@ histórico.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-17 (tarde): nada que pase la vara; se barrió manual mecánica pdf, Beetle Combi guía, liquidación sueldos, plantillas excel contador, libro de caja, mecánica motos láminas, costos emprendedores.
+
+**Señales del día ES (2026-12-17, tarde):**
+- Aula Visual Pro (1488851590978168, BRL): 16 activos «Manual Visual de Mecánica de Motos · 72 láminas + 3 bonos», todos creados hace <1 d; sin cohorte, re-medir en 7 días.
+- Edupro México (1179269868599208, MXN): «Formación completa en Mecánica por $50», pago único $50; 8 / 12 con 7+ d (resto multi-curso: idiomas, barbería); no llega a 10 y son cursos amplios.
+- Club Vocho (1426827740520804): 19 activos, 0 con 7+ d (todos de hace <3 d, creativo «4.9/5»); sin cohorte.
+- Contabilidad: Contador Alexander Quevedo (PE, software de planilla) y Excelentemx (MX, «5 talleres grabados $800 Fiscal 2027») con 1 ad cada uno; sin cohorte.
+
 ### 🎯 «5 expedientes»: casos de misterio para resolver en pack (juego imprimible/PDF) — CASO CERO · `entretenimiento/juegos-misterio-pdf` · 2026-12-17 · sesión ES (mañana)
 - **Qué es:** pack de 5 casos/expedientes de misterio («5 noches de misterio en un solo pack», «un regalo para resolver juntos»); precio piso $11.990 (CLP) · $199 MXN · $35.990 COP. Página sin persona en el nombre. Es entretenimiento, no conocimiento: el dueño decide si encaja.
 - **Por qué es ganador:** cohorte 7+ **≥19 / 51 activos** (piso: la API devolvió 50) · ≥8 fechas de creación distintas desde 2026-09-07 hasta el lote de ayer (12-16) · mismo molde repetido en 3 monedas (CL, MX, CO) · un imitador en Bolivia (Mundo digital, «29 libros de misterio por 25 Bs», 2 ads).

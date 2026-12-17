@@ -97,6 +97,7 @@ Cada sesión la lee antes de generar keywords y **agrega** las que descubre.
 | `enfermería fichas` / `apuntes enfermería` en el bloque ES | short-dramas (16 418 est.), novelas y fábricas de hoy | `page_ids` + keyword de título; `kinesiología guía pdf` sí es angosta (12 est.) |
 | `page_ids` solo en El Mecánico Automotriz (89 activos) | devuelve los 50 más nuevos: 0/50 con 7+ d el 12-12 contra ≥31 real | `page_ids` + `diagrama auto` (trae la tanda vieja del 12-07) |
 | `pdf COP`, `guía MXN`, `planner digital` en el bloque ES | 50 ads de hoy (574, 2751, 546 est.), cohorte invisible; `mini curso grabado` solo 12 est. | sirven para nombres; medir con `page_ids`; `expedientes misterio pdf` es angosta (48 est.) |
+| `manual mecánica pdf` en el bloque ES | Sofía Ramírez (persona, ads de niños) y tandas de hoy ocupan los 50 primeros | `page_ids` + keyword de título |
 | un whale migra de página sin apagar el negocio | contar solo la página madre lo da por muerto | contar también las páginas hermanas de su ficha |
 
 ## Operadores a seguir (modo C)
@@ -129,7 +130,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-12-17 | ES (nube, tarde) | B perforar (ningún nodo libre >7 días: se perfora mecanica-automotriz/guias-autos-clasicos y contabilidad/kit-contable-guatemala) | en curso | en curso | en curso | en curso |
+| 2026-12-17 | ES (nube, tarde) | B perforar (ningún nodo libre >7 días: se perfora mecanica-automotriz/guias-autos-clasicos y contabilidad/kit-contable-guatemala) | guias-autos-clasicos + kit-contable | manual mecánica pdf · Beetle Combi guía (0) · liquidación sueldos plantilla · contador emprendedor plantillas excel · libro de caja plantilla · mecánica motos pdf láminas · costos emprendedores plantilla pdf (+4 conteos por page_id) | 0 tarjetas; 4 señales | guias-autos-clasicos: superficial (Club Vocho 0 con 7+ d; sin otros operadores); kit-contable: superficial (nada nuevo en MX/PE/CO) |
 | 2026-12-17 | ES (nube, mañana) | A huella | — | pdf COP · guía MXN · planner digital · mini curso grabado · expedientes misterio pdf (+6 conteos por page_id) | 1 tarjeta (Caso Cero ≥19/51); 5 señales | nodo nuevo entretenimiento/juegos-misterio-pdf: superficial |
 | 2026-12-16 | ES (nube, tarde) | B perforar (ningún nodo libre >7 días: se perfora educacion/fichas-estudio-derecho-farmacologia, otras carreras) | educacion/fichas-estudio-derecho-farmacologia | apuntes medicina pdf · resúmenes derecho pdf · fichas psicología · resúmenes concurso procuraduría (CO) (+7 conteos por page_id) | 1 tarjeta (concursos CO: Resúmenes Acelerados ≥24/28, Mapas del Derecho ≥18/32, Mapasyresumenes ≥11/38); 5 señales | fichas-estudio: superficial (derecho/concursos CO con cohorte; medicina y psicología sin cohorte; falta concursos PE/CL/MX) |
 | 2026-12-16 | ES (nube, mañana) | C operadores (tabla vacía: re-mediciones de señales) | El Mecánico Automotriz, Kit Nutri Pro, Cuentas Claras, Fenix Library, Apex Latino, Media Center, Estantería Digital | 9 conteos por page_id (+ keywords de título: manual garaje, diagrama auto, hablar público, método, Formatos editables, derecho) | 1 tarjeta (El Mecánico Automotriz ≥31/89); 6 señales | fichas-diagnostico: profundo (El Mecánico con cohorte ≥31, tarjeta); el resto sin cambio de estado |
