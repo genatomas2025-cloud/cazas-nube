@@ -31,3 +31,4 @@
 ## [2026-12-15] caza-auto | ES B perforar nutricionistas (enfermería/kinesiología) + Fenix (tarde) → 0 candidatos a bandeja
 ## [2026-12-16] caza-auto | ES C operadores (re-mediciones) → 1 candidatos a bandeja
 ## [2026-12-16] caza-auto | ES B perforar fichas-estudio-derecho (otras carreras, tarde) → 1 candidatos a bandeja
+## [2026-12-17] caza-auto | ES A huella → 1 candidatos a bandeja

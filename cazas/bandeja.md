@@ -26,6 +26,22 @@ histórico.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «5 expedientes»: casos de misterio para resolver en pack (juego imprimible/PDF) — CASO CERO · `entretenimiento/juegos-misterio-pdf` · 2026-12-17 · sesión ES (mañana)
+- **Qué es:** pack de 5 casos/expedientes de misterio («5 noches de misterio en un solo pack», «un regalo para resolver juntos»); precio piso $11.990 (CLP) · $199 MXN · $35.990 COP. Página sin persona en el nombre. Es entretenimiento, no conocimiento: el dueño decide si encaja.
+- **Por qué es ganador:** cohorte 7+ **≥19 / 51 activos** (piso: la API devolvió 50) · ≥8 fechas de creación distintas desde 2026-09-07 hasta el lote de ayer (12-16) · mismo molde repetido en 3 monedas (CL, MX, CO) · un imitador en Bolivia (Mundo digital, «29 libros de misterio por 25 Bs», 2 ads).
+- **Qué hacer:** modelar el molde «5 casos por precio de un café, para jugar en grupo» · destino: mercado hispano u otro que elijas al revisar · ángulo: regalo de Navidad / noche de juego en casa. Si es FÍSICO (cartas impresas) habría que pasarlo a PDF imprimible: no se sabe.
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1496983690153856&search_type=page&media_type=all (país principal no determinado por API)
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir (qué entrega, precio real, si cierra por checkout o WhatsApp). Snapshot: https://www.facebook.com/ads/library/?id=1197387639520557
+- Score 2/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API, snapshot no verificado desde la nube.
+
+**Señales del día ES (2026-12-17, mañana):**
+- Lobina MX (730714846796140): 6 / 10 con 7+ d («¿Qué señuelo usar? 2 guías por $150 MXN», pesca); falta 4 para la vara; re-medir en 7 días.
+- Camino al Éxito (925191860684653): 8 / 10 pero 8 ads son de hace 4-5 meses y los 2 nuevos de hoy («Por solo $19.900»): posible zombi, no pasa.
+- Kits «Mi 2027» (Marcela de MVE Digital, Hoy Sí Planner TDAH, Daily Routine Club, Aura Serena): todo de hoy/ayer, estacional de enero; sin cohorte.
+- Academia Belleza Digital (1584332841421210): 0 / 6, todo de hoy («7x1: guía + 6 bonos por $15.000»); sin cohorte.
+- Patrones en PDF (1210181845507553): 1 / 10 y es costura (cae en manualidades); Centro de Recursos Digitales (electrodos fisio): 2 / 5.
+
 ### 🎯 Resúmenes y mapas para concursos públicos de Colombia (Procuraduría, docente, CGP) — Resúmenes Acelerados, Mapas del Derecho, Mapasyresumenes CO · `educacion/fichas-estudio-derecho-farmacologia` · 2026-12-16 · sesión ES (tarde)
 - **Qué es:** PDF de resúmenes/mapas del temario de concursos públicos colombianos («Procuraduría 2027 en 150 páginas», concurso docente, contratación estatal; mapas de laboral, disciplinario y CGP). Precio visible en un operador: COP 31.900 (~USD 8). Páginas sin persona en el nombre.
 - **Por qué es ganador:** 3 páginas hermanas con el mismo molde, cada una sobre la vara: Resúmenes Acelerados **≥24 / 28**, Mapas del Derecho **≥18 / 32**, Mapasyresumenes **≥11 / 38** (cohorte 7+ d; tandas desde el 11-20) · ≥3 fechas de creación y ads nuevos en cada una · el molde se repite en 3 operadores.
