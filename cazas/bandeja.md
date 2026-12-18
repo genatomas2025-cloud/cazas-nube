@@ -26,6 +26,23 @@ histórico.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «La mente de los 6 mayores genios» (6 libros + cuaderno de regalo) — Templanza PE + Biblioteca Genios AR · `desarrollo-personal/libros-genios-estoicismo` (nodo nuevo) · 2026-12-18 · sesión ES (mañana)
+- **Qué es:** pack de «6 libros» de mente/estrategia/estoicismo («La Mente del Estratega · 6 libros + Cuaderno de regalo», «Domina tu Mente: 6 Libros de Sabiduría Estoica»); precio no visible por API. Páginas sin persona en el nombre. Si los libros son PDF encaja; si es físico no: no se sabe.
+- **Por qué es ganador:** Templanza PE ≥50 / 56 activos con 7+ d (piso; 31 ads de la oferta «6 mayores genios» en 2 tandas, 11 del SKU estoico) · Biblioteca Genios AR 12 / 25 con 7+ d, 5 fechas de creación · 2 operadores independientes con el mismo molde y título en 2 monedas (PEN, ARS) · ads vivos de hace 3 d (AR) y 10 d (PE).
+- **Qué hacer:** modelar el molde «6 libros de los grandes pensadores + cuaderno de regalo» · destino: mercado hispano u otro que elijas al revisar · ángulo: mente estoica/estratega, bono tangible. Verificar primero si es PDF.
+- **Ads Library:** PE https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PE&view_all_page_id=1295901480275112&search_type=page&media_type=all · AR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&view_all_page_id=1358445110695316&search_type=page&media_type=all
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir (qué entrega, precio, checkout o WhatsApp). Snapshots: https://www.facebook.com/ads/library/?id=1855005075537807 · https://www.facebook.com/ads/library/?id=1147704301571338
+- Score 2/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API, snapshot no verificado desde la nube.
+
+**Señales del día ES (2026-12-18, mañana):**
+- Mundo de Genios (1253227267869686, COP): 13 / 23 con 7+ d («+6.000 personas se inscribieron», «lectura rápida y memoria»); no se identificó qué vende (curso vs PDF) ni el formato; pasa la vara de cohorte pero no el gate: verificar en la PC.
+- Pequeños Detectives (1466123419912346): 2 / 50 con 7+ d (piso, 68 est.), relanzaron 20 ads el 12-12 y 20 hoy; mismo nodo que Caso Cero (misterio imprimible); re-medir en 7 días.
+- Misterio imprimible, otros operadores (Guizz Press 8 ads de hace 2 d, Symbol & Path 2, Caso Cerrado Escape Rooms AR 2, Escape Room en casa 3): todos <3 d, sin cohorte.
+- Valentina Ríos (1245937505280284): ~9 ads «+3000 ya lo descargaron», ~7 d, página con persona: marca personal, no entra.
+- Oratoria/hablar en público en MX/CO/CL/EC/GT: cero con `ALL` pendiente; el bloque ES sin keyword solo trae short-dramas.
+
+
 ES 2026-12-17 (tarde): nada que pase la vara; se barrió manual mecánica pdf, Beetle Combi guía, liquidación sueldos, plantillas excel contador, libro de caja, mecánica motos láminas, costos emprendedores.
 
 **Señales del día ES (2026-12-17, tarde):**
