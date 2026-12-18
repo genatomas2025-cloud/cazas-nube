@@ -36,3 +36,5 @@
 ## [2026-12-17] caza-auto | ES perforar guias-autos-clasicos+kit-contable (tarde) → 0 candidatos a bandeja
 
 ## [2026-12-18] caza-auto | ES B perforar pdfs-s8-peru+juegos-misterio-pdf → 1 candidatos a bandeja
+
+## [2026-12-18] caza-auto | ES B perforar fichas-estudio+media-center (tarde) → 1 candidatos a bandeja

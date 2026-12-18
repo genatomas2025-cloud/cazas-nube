@@ -26,6 +26,22 @@ histórico.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Las 7 materias de Psicología resumidas para los finales» (PDF de repaso para estudiantes) — Color Studio AR · `educacion/fichas-estudio-derecho-farmacologia` (subeje psicología) · 2026-12-18 · sesión ES (tarde)
+- **Qué es:** resumen de las 7 materias de Psicología («Todo para tus finales en un PDF», «305 tarjetas para repasar», «Kit de ingresante 2027»), para estudiar desde el celu. Página sin persona; precio no visible por API.
+- **Por qué es ganador:** cohorte 7+ **36 / 40 activos** (est. 42) solo en AR · creado en 10 lotes desde 2026-10-20 (~59 d) hasta 2026-12-12 · creativos distintos de un mismo molde (finales, parciales, ingreso 2027) · un solo operador; no se vio imitador.
+- **Qué hacer:** modelar el molde «las N materias de la carrera, resumidas y ordenadas, para rendir el final» · destino: mercado hispano u otro que elijas al revisar · ángulo: finales de diciembre/marzo, repaso en el celular. Verificar si es PDF y el precio.
+- **Ads Library:** AR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&view_all_page_id=1435703229615910&search_type=page&media_type=all
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir (qué entrega, precio, checkout o WhatsApp). Snapshots: https://www.facebook.com/ads/library/?id=1175481588311902 · https://www.facebook.com/ads/library/?id=2682739908850401
+- Score 2/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (delivery start), snapshot no verificado desde la nube.
+
+**Señales del día ES (2026-12-18, tarde):**
+- Media Center México (102603028861491): Kit Jurídico 2027 ($99 MXN) maduró, 13 / 13 con 7+ d; ya tiene tarjeta (12-10), sin cambio de veredicto.
+- Everskill (1170032949535240): 40 activos, dos ofertas (pack jurídico AR en USD; «1.200 planos de cajas acústicas»); todo de hace <6-7 d, sin cohorte; re-medir 12-26.
+- Educarte Digital (103036405526163): «kit de contabilidad» 4 ads de hoy/ayer, sin cohorte.
+- Red Aprendia (Guias Practicas Aprendia, Aprende Hoy, Aprende Rapido, etc.): fichas de contabilidad/costos en MXN repartidas en páginas hermanas, ninguna ≥10 sola en esta búsqueda; ya cubierta por aprende-con-guias-profesionales.
+- Contabilidad, arquitectura y derecho (abogados): abogados con persona (Dra. Burgos, Legalmente Rubiano) = marca personal, no entran; Formación Práctica ya tiene tarjeta.
+
 ### 🎯 «La mente de los 6 mayores genios» (6 libros + cuaderno de regalo) — Templanza PE + Biblioteca Genios AR · `desarrollo-personal/libros-genios-estoicismo` (nodo nuevo) · 2026-12-18 · sesión ES (mañana)
 - **Qué es:** pack de «6 libros» de mente/estrategia/estoicismo («La Mente del Estratega · 6 libros + Cuaderno de regalo», «Domina tu Mente: 6 Libros de Sabiduría Estoica»); precio no visible por API. Páginas sin persona en el nombre. Si los libros son PDF encaja; si es físico no: no se sabe.
 - **Por qué es ganador:** Templanza PE ≥50 / 56 activos con 7+ d (piso; 31 ads de la oferta «6 mayores genios» en 2 tandas, 11 del SKU estoico) · Biblioteca Genios AR 12 / 25 con 7+ d, 5 fechas de creación · 2 operadores independientes con el mismo molde y título en 2 monedas (PEN, ARS) · ads vivos de hace 3 d (AR) y 10 d (PE).
