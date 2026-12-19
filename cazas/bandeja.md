@@ -26,6 +26,14 @@ histórico.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-19: nada que pase la vara; se re-midieron Mundo de Genios, Aula Visual Pro, Edupro México y Everskill (modo C, agenda y operadores vacíos).
+
+**Señales del día ES (2026-12-19, mañana):**
+- Mundo de Genios (1253227267869686, COP): subió a ≈17 / 26 con 7+ d (3 tandas «+6.000 personas se inscribieron», una nueva del 12-17 «+6840»); cumple cohorte pero sigue sin identificarse qué vende (el copy habla de «inscribirse»: posible curso) y no hay URL en la API: verificar en la PC antes de pensar en tarjeta.
+- Everskill (1170032949535240): 7 / 50 con 7+ d (piso), todas «cajas acústicas / planos de bafles» del 12-11; el pack jurídico AR tiene 0 con 7+ d (de hace <6 d); no llega a 10, re-medir 12-26.
+- Aula Visual Pro (1488851590978168, BRL): 38 activos «Manual Visual de Mecánica de Motos · 72 láminas + 3 bonos», todos creados el 12-17: 0 con 7+ d; re-medir 12-24.
+- Edupro México (1179269868599208): 8 / 12 con 7+ d, sigue multi-curso a $50 MXN (mecánica, idiomas, barbería: cursos amplios); no llega a 10.
+
 ### 🎯 «Las 7 materias de Psicología resumidas para los finales» (PDF de repaso para estudiantes) — Color Studio AR · `educacion/fichas-estudio-derecho-farmacologia` (subeje psicología) · 2026-12-18 · sesión ES (tarde)
 - **Qué es:** resumen de las 7 materias de Psicología («Todo para tus finales en un PDF», «305 tarjetas para repasar», «Kit de ingresante 2027»), para estudiar desde el celu. Página sin persona; precio no visible por API.
 - **Por qué es ganador:** cohorte 7+ **36 / 40 activos** (est. 42) solo en AR · creado en 10 lotes desde 2026-10-20 (~59 d) hasta 2026-12-12 · creativos distintos de un mismo molde (finales, parciales, ingreso 2027) · un solo operador; no se vio imitador.
