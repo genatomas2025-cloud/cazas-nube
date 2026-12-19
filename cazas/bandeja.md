@@ -26,6 +26,19 @@ histórico.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «54 fichas para consultar» multi-industria (PDF de fichas visuales «paso a paso») — Aprende con Guias Profesionales MX · `fichas-tecnicas/aprende-con-guias-profesionales` · 2026-12-19 · sesión ES (tarde)
+- **Qué es:** fábrica de packs de «50-54 fichas para consultar» / «100 ejercicios resueltos paso a paso» por tema (contabilidad, JavaScript, Linux, contratos de obra, sensores, aeronáutica, DBT…), en MXN. Página sin persona; precio y formato (PDF) no visibles por API.
+- **Por qué es ganador:** cohorte 7+ **≥27 / 50 activos** (est. 189; piso, la API no pagina) de un solo page_id · creados en decenas de fechas distintas, el más viejo hace ~13 d y 12-13 d de operación continua, ≥1 creado hoy (operador vivo) · el molde repite en los SKUs, pero **ningún SKU suelto llega a 10** (cocina molecular ≈4, ejercicios resueltos 3, contabilidad 2): el ganador es el molde, no un producto.
+- **Qué hacer:** modelar el molde «N fichas para consultar + título en MAYÚSCULAS + tema de nicho» eligiendo UN tema con demanda propia · destino: mercado hispano u otro que elijas al revisar · ángulo: consulta rápida, paso a paso, sin teoría. Verificar en la PC qué entrega, precio y qué SKUs rinden. Nota: «cocina molecular» roza recetarios (excluido); no usar ese tema.
+- **Ads Library:** MX https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=1380966491766673&search_type=page&media_type=all
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir (qué entrega, precio, checkout o WhatsApp). Snapshots: https://www.facebook.com/ads/library/?id=1094043880331635 · https://www.facebook.com/ads/library/?id=1895107408160034
+- Score 2/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API, snapshot no verificado desde la nube. Cohorte multi-SKU: juzgar en la PC si cuenta como una sola oferta.
+
+**Señales del día ES (2026-12-19, tarde):**
+- Tarjetas de Enfermería (1548448715008032, USD): 13 activos, 11 de las últimas 4 d, solo 2 con 7+ d; «100 Tarjetas para consultar en 3 segundos»; no llega a 10, re-medir 12-26.
+- TIZA Planeaciones Docentes (1548331911689003, COP): 1 activo (creado hoy); sin cohorte.
+
 ES 2026-12-19: nada que pase la vara; se re-midieron Mundo de Genios, Aula Visual Pro, Edupro México y Everskill (modo C, agenda y operadores vacíos).
 
 **Señales del día ES (2026-12-19, mañana):**
