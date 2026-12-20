@@ -41,3 +41,4 @@
 ## [2026-12-19] caza-auto | ES C agenda re-mediciones → 0 candidatos a bandeja
 ## [2026-12-19] caza-auto | ES B perforar aprende-con-guias-profesionales (tarde) → 1 candidatos a bandeja
 ## [2026-12-20] caza-auto | ES lint de la cola → 0 candidatos a bandeja
+## [2026-12-20] caza-auto | ES lint de la cola (tarde, domingo) → 0 candidatos a bandeja
