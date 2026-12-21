@@ -40,6 +40,7 @@ los nichos que emergen.
 | salud/materiales-nutricionistas | — | ES | superficial | 2026-12-10: Nutri Listo 14/50 (piso) | apareció por huella el 2026-12-10; perforar: otras profesiones (psicología, kinesiología), país principal |
 | mecanica-automotriz/guias-autos-clasicos | — | ES | superficial | 2026-12-10: Garage Clásico AR 10/27 | apareció por huella el 2026-12-10; perforar: otros modelos/marcas, MX/CO/PE |
 | desarrollo-personal/pdfs-s8-peru | — | ES | superficial | 2026-12-14: Apex Latino (764341140091396, PE) ≥29/105; SKUs oratoria ≈10, mente ≈8, hábitos 5, lectura 5 | apareció por huella el 2026-12-14; tarjeta en bandeja; perforar: oratoria/hábitos en otros países (MX, CO, CL), otros operadores de PDF a precio piso |
+| packs-low-ticket/digital-academy | — | ES | superficial | 2026-12-21: Digital Academy (858372700683858) ≥23/47; Revit 7, sublimación 5, mecánica 4, chat 6 | apareció por huella el 2026-12-21; tarjeta en bandeja; perforar: qué entrega, SKUs por rubro, otras páginas del molde |
 | packs-low-ticket/media-center-mexico | — | ES | virgen | 2026-12-10 tarde: Media Center México (102603028861491, MX) ≥22/107; packs $99 MXN multi-rubro | apareció por perforar; tarjeta en bandeja; perforar: qué entrega, SKUs por rubro, otras páginas del mismo molde |
 | educacion/guias-dibujadas-fenix | — | ES | superficial | 2026-12-14: Fenix Library (1455853117614278) oratoria 13/13, ≈1089 est. multi-SKU (peritaje, luminotecnia, calderas, FTTH, griego); tarjeta en bandeja | apareció por perforar oratoria el 2026-12-14; perforar: qué SKU repite ≥10 aparte de oratoria, país principal, precio |
 | educacion/fichas-estudio-derecho-farmacologia | — | ES | superficial | 2026-12-14: Estantería Digital (1428024453721613) ≥18/59 (piso); farmacología 6, derecho el resto; tarjeta en bandeja | apareció el 2026-12-14; perforar: otras carreras (psicología, medicina, contabilidad), otros operadores de apuntes en AR/CL/MX |
@@ -74,6 +75,7 @@ Cada sesión la lee antes de generar keywords y **agrega** las que descubre.
 | bloque `es` sin BO / EC / GT | subcuenta a los operadores andinos | `countries: ["MX","CO","AR","PE","CL","BO","EC","GT","ES"]` |
 | `ad_creation_time` viejo sin impresiones | ads zombis | abrir el snapshot: «isn't in the Ad Library / no impressions» no cuenta |
 | follow ads («Visit Instagram profile») | infl an la longevidad | la longevidad se lee **sobre el ad que vende** |
+| `pack bonos acceso inmediato` / `mini curso grabado plantillas` en el bloque ES | 893 est. de ads de hoy / 0 (AND por token) | `plantillas excel pdf` y `planner imprimible` rinden nombres; medir con `page_ids` |
 | `limit: 50` que devuelve 50 ads de hoy | cohorte truncada | reportar como piso, repetir con `page_ids` + `countries` |
 | snapshot sin espera | `get_page_text` devuelve solo el encabezado | `wait` 4 s antes de leer |
 | landing de operador 🇧🇷 | geo-redirige por idioma | el precio del mercado cazado se mira desde el checkout |
@@ -134,7 +136,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-12-21 | ES (nube, mañana) | A huella | — | en curso | en curso | — |
+| 2026-12-21 | ES (nube, mañana) | A huella | — | plantillas excel pdf · planner imprimible · guía completa pdf descargá · pack bonos acceso inmediato · mini curso grabado plantillas (0) (+9 conteos por page_id) | 1 tarjeta (Digital Academy MX/AR/BO 23/47); 5 señales | nodo nuevo packs-low-ticket/digital-academy: superficial |
 | 2026-12-20 | ES (nube, tarde) | lint de la cola (domingo, sin caza) | todos los nodos ES | — | 0 tarjetas; ningún nodo >30 días, ningún 🟡 vencido, agenda y re-mediciones sin fecha cumplida; repite el lint de la mañana | nodos sin cambio de estado |
 | 2026-12-20 | ES (nube, mañana) | lint de la cola | todos los nodos ES | — (domingo, sin caza) | 0 tarjetas; ningún nodo >30 días, ningún 🟡 vencido, agenda vacía; media-center-mexico figura virgen aunque se perforó el 12-18 | nodos sin cambio de estado |
 | 2026-12-19 | ES (nube, tarde) | B perforar (nodo libre >7 días: fichas-tecnicas/aprende-con-guias-profesionales, último toque 12-11) | aprende-con-guias-profesionales | page_ids Aprende con Guias (guía profesional · paso a paso) · page_ids Tarjetas de Enfermería · page_ids TIZA | 1 tarjeta (Aprende con Guias MX ≥27/50, molde multi-SKU); 2 señales | aprende-con-guias: superficial (madura: 1→≥27 con 7+ d en 8 d; ningún SKU ≥10; perforar SKUs sin título y precio en la PC) |

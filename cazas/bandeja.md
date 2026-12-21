@@ -26,6 +26,22 @@ histórico.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Packs de archivos a precio piso por rubro (Revit 5 en 1 + 4 bonos «99 MXN», Mecánica Automotriz, +500.000 diseños sublimación) — Digital Academy MX/AR/BO · `packs-low-ticket/digital-academy` (nodo nuevo) · 2026-12-21 · sesión ES (mañana)
+- **Qué es:** fábrica de packs de archivos descargables («Pack Revit 5 en 1 + 4 Bonos», «Pack Full Mecánica Automotriz», «+500.000 diseños para sublimación») a precio piso: 99 MXN, 5900 ARS, Bs 25; cierre «Chatea con nosotros» (WhatsApp/Messenger) y ads de «Oferta de lanzamiento». Entregable y precio real no visibles por API.
+- **Por qué es ganador:** cohorte 7+ **23 / 47 activos** de un solo page_id · SKUs: Revit 7, sublimación 5, mecánica 4, chat 6 (ningún SKU suelto ≥10: el ganador es el molde) · el más viejo ~ago-2026 y 24 ads nuevos del 12-18/12-20 (operador vivo) · precios por país (MX/AR/BO) · mismo molde que Media Center México (ya en bandeja).
+- **Qué hacer:** modelar el molde «pack + 4-5 bonos a precio piso» en UN rubro con demanda propia · destino: mercado hispano u otro que elijas al revisar · ángulo: oferta de lanzamiento, precio local por país. Verificar en la PC qué entrega (¿archivos con licencia?, ¿pirateados?) antes de decidir.
+- **Ads Library:** MX https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=858372700683858&search_type=page&media_type=all
+- **Landing:** WA: ficha reconstruida — vende: packs de archivos por rubro · promesa: pack + bonos · precio dicho (piso): 99 MXN / 5900 ARS / Bs 25 · no se sabe: contenido exacto, escalera, teléfono, garantía · escalera: n/e. Snapshots: https://www.facebook.com/ads/library/?id=1250432020756004 · https://www.facebook.com/ads/library/?id=2303326347210233
+- Score 2/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API, snapshot no verificado desde la nube. Cohorte multi-SKU: juzgar en la PC si cuenta como una sola oferta.
+
+**Señales del día ES (2026-12-21, mañana):**
+- Educación Digital (1283803901485957, USD): 9 / 24 con 7+ d, «Descarga Ahora»/«Oferta 50%» sin oferta nombrada; a un ad de la vara, re-medir 12-28.
+- TeAyudo.Civil (974473182419494, PEN): 12 activos, todos del 12-19, «21-33 plantillas de concreto/suelos/pavimentos a S/29.90»; 0 con 7+ d, re-medir 12-28.
+- Editorial Bialu (1423035284232503, PEN): 39 activos del 12-18, «Libro PDF Maestro de Obra / Cuaderno de Excel / Power BI a S/ 10»; 0 con 7+ d, re-medir 12-28.
+- MOTOR IQ (1505315205998640, COP): 6 activos del 12-17, «Fórmula 1: La Guía Completa + 2 bonus»; 0 con 7+ d.
+- Ideasjugadas (117149811443449, ARS): 2 / 7 con 7+ d, planner 2027 + manuales; sin cohorte.
+
 ### 🎯 «54 fichas para consultar» multi-industria (PDF de fichas visuales «paso a paso») — Aprende con Guias Profesionales MX · `fichas-tecnicas/aprende-con-guias-profesionales` · 2026-12-19 · sesión ES (tarde)
 - **Qué es:** fábrica de packs de «50-54 fichas para consultar» / «100 ejercicios resueltos paso a paso» por tema (contabilidad, JavaScript, Linux, contratos de obra, sensores, aeronáutica, DBT…), en MXN. Página sin persona; precio y formato (PDF) no visibles por API.
 - **Por qué es ganador:** cohorte 7+ **≥27 / 50 activos** (est. 189; piso, la API no pagina) de un solo page_id · creados en decenas de fechas distintas, el más viejo hace ~13 d y 12-13 d de operación continua, ≥1 creado hoy (operador vivo) · el molde repite en los SKUs, pero **ningún SKU suelto llega a 10** (cocina molecular ≈4, ejercicios resueltos 3, contabilidad 2): el ganador es el molde, no un producto.
