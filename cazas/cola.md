@@ -134,6 +134,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-21 | ES (nube, mañana) | A huella | — | en curso | en curso | — |
 | 2026-12-20 | ES (nube, tarde) | lint de la cola (domingo, sin caza) | todos los nodos ES | — | 0 tarjetas; ningún nodo >30 días, ningún 🟡 vencido, agenda y re-mediciones sin fecha cumplida; repite el lint de la mañana | nodos sin cambio de estado |
 | 2026-12-20 | ES (nube, mañana) | lint de la cola | todos los nodos ES | — (domingo, sin caza) | 0 tarjetas; ningún nodo >30 días, ningún 🟡 vencido, agenda vacía; media-center-mexico figura virgen aunque se perforó el 12-18 | nodos sin cambio de estado |
 | 2026-12-19 | ES (nube, tarde) | B perforar (nodo libre >7 días: fichas-tecnicas/aprende-con-guias-profesionales, último toque 12-11) | aprende-con-guias-profesionales | page_ids Aprende con Guias (guía profesional · paso a paso) · page_ids Tarjetas de Enfermería · page_ids TIZA | 1 tarjeta (Aprende con Guias MX ≥27/50, molde multi-SKU); 2 señales | aprende-con-guias: superficial (madura: 1→≥27 con 7+ d en 8 d; ningún SKU ≥10; perforar SKUs sin título y precio en la PC) |
