@@ -26,6 +26,11 @@ histórico.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-21 (tarde): nada que pase la vara; se barrió plantillas psicólogos, nutricionistas plantillas, planes alimentación nutrición, Kit Nutri, page_ids Nutri Listo y TodoAprende.
+- Señal: Nutri Listo (1431610173366748): 0 / 8 con 7+ d (todo del 12-19/20; el 12-10 era 14/50), rotó la tanda; re-medir 12-28.
+- Señal: TodoAprende (1393907173802691): ≥44 / 50 (piso) con 7+ d, ningún SKU ≥10 (urgencias, motos, radiografía 6 c/u); ya tiene tarjeta.
+- Señal: Media Center México: «+4.000 archivos de nutrición $99» 2 de 5 con 7+ d; molde ya en bandeja.
+
 ### 🎯 Packs de archivos a precio piso por rubro (Revit 5 en 1 + 4 bonos «99 MXN», Mecánica Automotriz, +500.000 diseños sublimación) — Digital Academy MX/AR/BO · `packs-low-ticket/digital-academy` (nodo nuevo) · 2026-12-21 · sesión ES (mañana)
 - **Qué es:** fábrica de packs de archivos descargables («Pack Revit 5 en 1 + 4 Bonos», «Pack Full Mecánica Automotriz», «+500.000 diseños para sublimación») a precio piso: 99 MXN, 5900 ARS, Bs 25; cierre «Chatea con nosotros» (WhatsApp/Messenger) y ads de «Oferta de lanzamiento». Entregable y precio real no visibles por API.
 - **Por qué es ganador:** cohorte 7+ **23 / 47 activos** de un solo page_id · SKUs: Revit 7, sublimación 5, mecánica 4, chat 6 (ningún SKU suelto ≥10: el ganador es el molde) · el más viejo ~ago-2026 y 24 ads nuevos del 12-18/12-20 (operador vivo) · precios por país (MX/AR/BO) · mismo molde que Media Center México (ya en bandeja).

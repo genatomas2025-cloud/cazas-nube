@@ -136,7 +136,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-12-21 | ES (nube, tarde) | B perforar (ningún nodo libre >7 días: se perfora salud/materiales-nutricionistas y fichas-tecnicas/manuales-visuales-todoaprende) | en curso | — | en curso | — |
+| 2026-12-21 | ES (nube, tarde) | B perforar (ningún nodo libre >7 días: se perfora salud/materiales-nutricionistas y fichas-tecnicas/manuales-visuales-todoaprende) | nutricionistas + todoaprende | plantillas psicólogos pdf · nutricionistas plantillas pacientes · planes alimentación editables nutrición · Kit Nutri (+2 conteos por page_id) | 0 tarjetas; 3 señales (Nutri Listo 0/8, rotó la tanda; TodoAprende ≥44/50 sin SKU ≥10) | nutricionistas: superficial (sin cohorte; psicología sin oferta); todoaprende: virgen sin cambios |
 | 2026-12-21 | ES (nube, mañana) | A huella | — | plantillas excel pdf · planner imprimible · guía completa pdf descargá · pack bonos acceso inmediato · mini curso grabado plantillas (0) (+9 conteos por page_id) | 1 tarjeta (Digital Academy MX/AR/BO 23/47); 5 señales | nodo nuevo packs-low-ticket/digital-academy: superficial |
 | 2026-12-20 | ES (nube, tarde) | lint de la cola (domingo, sin caza) | todos los nodos ES | — | 0 tarjetas; ningún nodo >30 días, ningún 🟡 vencido, agenda y re-mediciones sin fecha cumplida; repite el lint de la mañana | nodos sin cambio de estado |
 | 2026-12-20 | ES (nube, mañana) | lint de la cola | todos los nodos ES | — (domingo, sin caza) | 0 tarjetas; ningún nodo >30 días, ningún 🟡 vencido, agenda vacía; media-center-mexico figura virgen aunque se perforó el 12-18 | nodos sin cambio de estado |
