@@ -26,6 +26,31 @@ histórico.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Pack de plantillas Excel «por 90 MXN» para el pequeño negocio (nómina, aguinaldo, ventas del día, rentabilidad por producto) — Todo Digital MX · `packs-low-ticket/todo-digital-excel-90mxn` (nodo nuevo) · 2026-12-22 · sesión ES (tarde)
+- **Qué es:** pack de hojas de cálculo Excel («Todo el pack de Excel por 90 MXN», «La nómina se calcula sola · $90 MXN», «Aguinaldo calculado en 1 minuto», «Mira cuánto te deja cada producto», «Tu venta del día, sumada sola») a precio piso de 90 MXN. Entregable y checkout no visibles por API.
+- **Por qué es ganador:** cohorte 7+ **14 / 18 activos** de un solo page_id (los 18 visibles) · el más viejo ~oct-2026 (≈60 días) · 4 ads nuevos del 12-20 («Todo esto en una carpeta»: operador vivo) · cuatro ángulos distintos sobre la misma oferta · 90 MXN en el título (el precio está en el copy).
+- **Qué hacer:** modelar tal cual: pack de plantillas Excel de gestión (nómina, aguinaldo, caja diaria, margen por producto) a precio piso · destino: mercado hispano (MX origen) u otro que elijas al revisar · ángulo: «se calcula sola», aguinaldo en diciembre. Verificar en la PC qué entrega y el checkout antes de decidir.
+- **Ads Library:** MX https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=916814288184704&search_type=page&media_type=all
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir (sin URL en la API). Snapshots: https://www.facebook.com/ads/library/?id=1845807486582459 · https://www.facebook.com/ads/library/?id=3034152430267524 · https://www.facebook.com/ads/library/?id=1864772214710896
+- Score 2/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API, snapshot no verificado desde la nube. País MX inferido por el precio en MXN.
+
+### 🎯 Mapas y guías visuales multi-tema (revisoría fiscal CO, derecho administrativo, monotributo AR) + plantillas «Mis Finanzas en Orden 2027» — Reforma tributaria AR/CO/MX · `contabilidad/kit-contable-guatemala` (fábrica; maduró del 12-09) · 2026-12-22 · sesión ES (tarde)
+- **Qué es:** fábrica de PDFs visuales («Guía visual de Revisoría Fiscal en Colombia», «Esquema del Derecho Administrativo», «Tu categoría y tu cuota en 4 pasos», plantillas Excel financieras 2027) con ads en rotación por tema. Precio y entregable no visibles por API.
+- **Por qué es ganador:** cohorte 7+ **15 / ≥50 activos** de un solo page_id (piso; est. 97) · el 12-09 medía 0/50, hoy 15: la fábrica maduró y sigue lanzando temas (ads del 12-20/12-21) · ningún SKU suelto ≥10 (Revisoría Fiscal 6, «¿Sabes si tu negocio de verdad gana?» 3, «liquidador 46 horas» 2): el ganador es el molde · comparte creativos con Academia Contable (1118542624667712, 177 est., 0/50 con 7+ d), posible misma red; no se suman.
+- **Qué hacer:** modelar el molde «mapa visual por tema» en UN tema con demanda propia (concursos, monotributo) · destino: mercado hispano u otro que elijas al revisar · ángulo: «más de 15 leyes… o un mapa por tema». Verificar en la PC qué entrega y precio.
+- **Ads Library:** AR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&view_all_page_id=1394329377105320&search_type=page&media_type=all
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir. Snapshots: https://www.facebook.com/ads/library/?id=983200801322757 · https://www.facebook.com/ads/library/?id=1180425251121144
+- Score 2/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API, snapshot no verificado desde la nube. Cohorte multi-SKU: juzgar en la PC si cuenta como una sola oferta. País AR sin confirmar (país principal no separable por API).
+
+**Señales del día ES (2026-12-22, tarde):**
+- Digital Store (361980300333428): ≈203 activos, «+80 Guías de Puesta a Punto de la Distribución» y «120 Diagnósticos para Aire Acondicionado Split»; 2 con 7+ d (12-12/12-14), el resto del 12-17 al 12-22; réplica EWN Digital Marketing (373492439188515) del 12-19; re-medir 12-29.
+- Kit Contable México (1433393123200580): 14 activos, «29 plantillas de Excel para México», todos del 12-19 al 12-22; 0 con 7+ d; clon Obrakit (755738174283765) 2 ads; re-medir 12-29.
+- Academia Contable (1118542624667712): ≈177 activos, mapas/plantillas; 0/50 con 7+ d en la tanda, 3 con 7+ d por keyword; re-medir 12-29.
+- JJGACADEMY (102840149245077): «Automatiza tu Anexo RDEP» (Ecuador), 6 ads del 12-15; sin cohorte.
+- Autos clásicos: otros modelos/marcas sin operadores de guías (solo concesionarias y herramientas).
+
 ES 2026-12-22: nada que pase la vara; se barrió page_ids Fenix Library, page_ids Serie Oficios (+ Durlock, mapas visuales), guía dibujos páginas, mapas visuales oficio.
 - Señal: Serie Oficios (1334674903071850): SKU «Durlock en mapas visuales» 9 / 9 con 7+ d (1 menos que la vara); resto multi-oficio repartido; re-medir 12-29.
 - Señal: Fenix Library (1455853117614278): 0 con 7+ d, rotó toda la tanda (hidráulica, topografía, redes, Ableton ≤10 c/u).

@@ -45,3 +45,5 @@
 ## [2026-12-21] caza-auto | ES A huella → 1 candidatos a bandeja
 ## [2026-12-21] caza-auto | ES B perforar nutricionistas+todoaprende (tarde) → 0 candidatos a bandeja
 ## [2026-12-22] caza-auto | ES B perforar serie-oficios+fenix → 0 candidatos a bandeja
+
+## [2026-12-22] caza-auto | ES B perforar kit-contable + guias-autos-clasicos (tarde) → 2 candidatos a bandeja
