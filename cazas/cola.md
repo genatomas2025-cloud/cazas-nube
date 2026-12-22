@@ -48,7 +48,7 @@ los nichos que emergen.
 | desarrollo-personal/libros-genios-estoicismo | — | ES | superficial | 2026-12-18: Templanza (1295901480275112, PE) ≥50/56, 31 ads «6 mayores genios»; Biblioteca Genios (1358445110695316, AR) 12/25; Mundo de Genios (COP) 13/23 sin identificar | apareció por huella el 2026-12-18; tarjeta en bandeja; perforar: ¿PDF o físico?, precio, otros operadores (Club Libros VIP PE, OASIS Digital BO), SKUs hermanos (estoicismo, partituras) |
 | fichas-tecnicas/aprende-con-guias-profesionales | — | ES | superficial | 2026-12-19: ≥27/50 con 7+ d (est. 189 activos), molde «N fichas para consultar»; SKUs ≤4 c/u; tarjeta en bandeja · 2026-12-08: 1 página (1380966491766673, MX), ~1765 ads, fábrica multi-industria | mapear catálogo por ofertas; buscar cuál repite ≥10 con 7+ días |
 | fichas-tecnicas/manuales-visuales-todoaprende | — | ES | virgen | 2026-12-09: TodoAprende (1393907173802691, MX) 15/50 solo con page_ids; «manual visual» ≈49/49 MX; fábrica multi-SKU técnico-sanitaria | apareció el 2026-12-09 (modo C); tarjeta en bandeja; perforar: cuál SKU (urgencias, radiografía, motos) repite ≥10 y precio/entrega por landing |
-| oficios/serie-oficios | — | ES | virgen | 2026-12-08: 1 página (1334674903071850), 138 ads, multi-oficio | observar; ninguna oferta con ≥10 y 7+ días |
+| oficios/serie-oficios | — | ES | superficial | 2026-12-08: 1 página (1334674903071850), 138 ads, multi-oficio | observar; ninguna oferta con ≥10 y 7+ días |
 | recetarios | — | todas | 🔴 | — | **EXCLUIDO por el dueño en la instalación: no se busca, no se perfora, no se agrega como hijo** |
 | neurokits | — | todas | 🔴 | — | **EXCLUIDO por el dueño en la instalación: no se busca, no se perfora, no se agrega como hijo** |
 | actividades-para-personas-mayores | — | todas | 🔴 | — | **EXCLUIDO por el dueño en la instalación: no se busca, no se perfora, no se agrega como hijo** |
@@ -104,6 +104,8 @@ Cada sesión la lee antes de generar keywords y **agrega** las que descubre.
 | un whale migra de página sin apagar el negocio | contar solo la página madre lo da por muerto | contar también las páginas hermanas de su ficha |
 | `hablar público guía` en el bloque ES | 269 est. dominados por short-dramas («La Emperatriz Lamentó Perderme») | `page_ids` + keyword de título; `oratoria guía pdf` en MX/CO/CL/EC/GT = 0 |
 | `casos misterio imprimir` en el bloque ES | mezcla Caso Cero, Guizz Press, Pequeños Detectives y «Detectives Bíblicos» (religión, se ignora) | `page_ids` + keyword de título |
+| `guía dibujos páginas` en el bloque ES | 622 est. mezclados con fábricas de hoy (Aprendia, Velas, Daniela Morales) | `page_ids` + keyword de título |
+| `page_ids` solo en Serie Oficios (139 activos) | 50 más nuevos: 0 con 7+ d; la cola vieja no se ve | `page_ids` + keyword del SKU (`Durlock`): 9/9 con 7+ d |
 | `fichas psicología` en el bloque ES (no mostró a Color Studio) | solo trae kits de consulta | `resúmenes psicología pdf` trae a Color Studio; `page_ids` + `countries:["AR"]` separa operadores de un solo país (AR=42, resto=0) |
 
 ## Operadores a seguir (modo C)
@@ -136,7 +138,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-12-22 | ES (nube, mañana) | B perforar (nodos libres >7 días: oficios/serie-oficios y educacion/guias-dibujadas-fenix) | serie-oficios + fenix | en curso | — | — |
+| 2026-12-22 | ES (nube, mañana) | B perforar (nodos libres >7 días: oficios/serie-oficios y educacion/guias-dibujadas-fenix) | serie-oficios + fenix | page_ids Fenix · page_ids Serie Oficios (+ Durlock, mapas visuales) · guía dibujos páginas · mapas visuales oficio | 0 tarjetas; 3 señales (Serie Oficios Durlock 9/9; Fenix 0 con 7+ d) | serie-oficios: superficial (Durlock 9/9, re-medir 12-29); fenix: superficial (rotó) |
 | 2026-12-21 | ES (nube, tarde) | B perforar (ningún nodo libre >7 días: se perfora salud/materiales-nutricionistas y fichas-tecnicas/manuales-visuales-todoaprende) | nutricionistas + todoaprende | plantillas psicólogos pdf · nutricionistas plantillas pacientes · planes alimentación editables nutrición · Kit Nutri (+2 conteos por page_id) | 0 tarjetas; 3 señales (Nutri Listo 0/8, rotó la tanda; TodoAprende ≥44/50 sin SKU ≥10) | nutricionistas: superficial (sin cohorte; psicología sin oferta); todoaprende: virgen sin cambios |
 | 2026-12-21 | ES (nube, mañana) | A huella | — | plantillas excel pdf · planner imprimible · guía completa pdf descargá · pack bonos acceso inmediato · mini curso grabado plantillas (0) (+9 conteos por page_id) | 1 tarjeta (Digital Academy MX/AR/BO 23/47); 5 señales | nodo nuevo packs-low-ticket/digital-academy: superficial |
 | 2026-12-20 | ES (nube, tarde) | lint de la cola (domingo, sin caza) | todos los nodos ES | — | 0 tarjetas; ningún nodo >30 días, ningún 🟡 vencido, agenda y re-mediciones sin fecha cumplida; repite el lint de la mañana | nodos sin cambio de estado |

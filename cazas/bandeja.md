@@ -26,6 +26,11 @@ histórico.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-22: nada que pase la vara; se barrió page_ids Fenix Library, page_ids Serie Oficios (+ Durlock, mapas visuales), guía dibujos páginas, mapas visuales oficio.
+- Señal: Serie Oficios (1334674903071850): SKU «Durlock en mapas visuales» 9 / 9 con 7+ d (1 menos que la vara); resto multi-oficio repartido; re-medir 12-29.
+- Señal: Fenix Library (1455853117614278): 0 con 7+ d, rotó toda la tanda (hidráulica, topografía, redes, Ableton ≤10 c/u).
+- Señal: Studio Facile (1514140218449201) y Croquis y Dictamen (1524359420754177): imitadores del molde «explicado con dibujos», todo ≤ 3 d; re-medir 12-29.
+
 ES 2026-12-21 (tarde): nada que pase la vara; se barrió plantillas psicólogos, nutricionistas plantillas, planes alimentación nutrición, Kit Nutri, page_ids Nutri Listo y TodoAprende.
 - Señal: Nutri Listo (1431610173366748): 0 / 8 con 7+ d (todo del 12-19/20; el 12-10 era 14/50), rotó la tanda; re-medir 12-28.
 - Señal: TodoAprende (1393907173802691): ≥44 / 50 (piso) con 7+ d, ningún SKU ≥10 (urgencias, motos, radiografía 6 c/u); ya tiene tarjeta.
