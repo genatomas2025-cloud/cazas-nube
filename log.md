@@ -47,3 +47,5 @@
 ## [2026-12-22] caza-auto | ES B perforar serie-oficios+fenix → 0 candidatos a bandeja
 
 ## [2026-12-22] caza-auto | ES B perforar kit-contable + guias-autos-clasicos (tarde) → 2 candidatos a bandeja
+
+## [2026-12-23] caza-auto | ES C operadores (re-mediciones) → 0 candidatos a bandeja

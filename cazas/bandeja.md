@@ -51,6 +51,12 @@ histórico.
 - JJGACADEMY (102840149245077): «Automatiza tu Anexo RDEP» (Ecuador), 6 ads del 12-15; sin cohorte.
 - Autos clásicos: otros modelos/marcas sin operadores de guías (solo concesionarias y herramientas).
 
+ES 2026-12-23: nada que pase la vara; se barrió re-medición por page_id de Serie Oficios (Durlock), Digital Store, Kit Contable México, Digital Academy, Todo Digital, Caso Cero, Reforma tributaria.
+- Señal: Serie Oficios (1334674903071850): «Durlock en mapas visuales» 9 / 9 con 7+ d, igual que ayer (1 menos que la vara); re-medir 12-29.
+- Señal: Reforma tributaria (1394329377105320): SKU Revisoría Fiscal 8 / 10 con 7+ d (antes 6), sigue sin SKU suelto ≥10; ya tarjeta de la fábrica.
+- Señal: Digital Store (361980300333428) 0 / 50 con 7+ d y Caso Cero (1496983690153856) 0 / 50 con 7+ d en la tanda: ambos rotaron los ads viejos (Caso Cero era ≥19/51 el 12-17); re-medir 12-29 con page_ids + keyword de título.
+- Señal: Todo Digital (916814288184704) 14 / 22 con 7+ d, 3 ads nuevos del 12-22 con ángulos «taller» y «horas extra»: el operador sigue vivo; Digital Academy 23 / 41 sin cambios.
+
 ES 2026-12-22: nada que pase la vara; se barrió page_ids Fenix Library, page_ids Serie Oficios (+ Durlock, mapas visuales), guía dibujos páginas, mapas visuales oficio.
 - Señal: Serie Oficios (1334674903071850): SKU «Durlock en mapas visuales» 9 / 9 con 7+ d (1 menos que la vara); resto multi-oficio repartido; re-medir 12-29.
 - Señal: Fenix Library (1455853117614278): 0 con 7+ d, rotó toda la tanda (hidráulica, topografía, redes, Ableton ≤10 c/u).
