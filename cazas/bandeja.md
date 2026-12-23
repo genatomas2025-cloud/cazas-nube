@@ -26,6 +26,12 @@ histórico.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-23 (tarde): nada que pase la vara; se barrió libros estoicismo pdf, Club Libros, Mente estoica y Templanza (por page_ids).
+
+**Señales del día ES (2026-12-23, tarde):**
+- Templanza (1295901480275112, PE): oferta «6 mayores genios» sigue viva, 29 / 50 con 7+ d (piso); SKUs nuevos SAMURAI y «TRAUMA con mapas visuales» de hace ~5 d, sin cohorte; re-medir ~12-30.
+- Mente estoica (1375445832328328): 50+ ads creados hoy («RECIBELO GRATIS HOY», lead magnet); sin cohorte, re-medir en 7 días.
+
 ### 🎯 Pack de plantillas Excel «por 90 MXN» para el pequeño negocio (nómina, aguinaldo, ventas del día, rentabilidad por producto) — Todo Digital MX · `packs-low-ticket/todo-digital-excel-90mxn` (nodo nuevo) · 2026-12-22 · sesión ES (tarde)
 - **Qué es:** pack de hojas de cálculo Excel («Todo el pack de Excel por 90 MXN», «La nómina se calcula sola · $90 MXN», «Aguinaldo calculado en 1 minuto», «Mira cuánto te deja cada producto», «Tu venta del día, sumada sola») a precio piso de 90 MXN. Entregable y checkout no visibles por API.
 - **Por qué es ganador:** cohorte 7+ **14 / 18 activos** de un solo page_id (los 18 visibles) · el más viejo ~oct-2026 (≈60 días) · 4 ads nuevos del 12-20 («Todo esto en una carpeta»: operador vivo) · cuatro ángulos distintos sobre la misma oferta · 90 MXN en el título (el precio está en el copy).
