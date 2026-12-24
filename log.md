@@ -51,3 +51,5 @@
 ## [2026-12-23] caza-auto | ES C operadores (re-mediciones) → 0 candidatos a bandeja
 
 ## [2026-12-23] caza-auto | ES B perforar libros-genios-estoicismo (tarde) → 0 candidatos a bandeja
+
+## [2026-12-24] caza-auto | ES A huella → 2 candidatos a bandeja

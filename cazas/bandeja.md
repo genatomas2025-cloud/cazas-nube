@@ -26,6 +26,31 @@ histórico.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Pack 3x1 «+300 productos de papelería» imprimible (agendas, calendarios y cuadernos con tus fotos) — Tu Solucion Digital · `packs-low-ticket/papeleria-imprimible-tu-solucion` (nodo nuevo, apareció por huella el 2026-12-24) · 2026-12-24 · sesión ES (mañana)
+- **Qué es:** pack de papelería imprimible/personalizable («Pack 3x1: +300 productos de papelería»; creativo hermano «Tus fotos en calendarios, agendas y cuadernos»). Precio, entregable y checkout no visibles por API (moneda del ad: USD).
+- **Por qué es ganador:** cohorte 7+ **18 / 44 activos** de un solo page_id (los 44 visibles, bajo el tope) · el más viejo creado ~2026-11-28 (≈26 días) y sigue activo · 17 ads de «Pack 3x1» a lo largo de ≥6 fechas distintas + 26 de «Tus fotos…» creados entre 12-16 y 12-24 (operador vivo, ángulo nuevo en rotación) · sin cara en los títulos.
+- **Qué hacer:** modelar el pack «3x1» de papelería imprimible con ángulo de personalizar con tus fotos · destino: mercado hispano u otro que elijas al revisar. Verificar en la PC qué entrega, el precio y si el mecanismo es el archivo imprimible (no el objeto físico) antes de decidir.
+- **Ads Library:** MX https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=1095087657010449&search_type=page&media_type=all (país principal no determinado por API; ads alcanzaron el bloque ES de 9 países)
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir (sin URL en la API). Snapshots: https://www.facebook.com/ads/library/?id=4648162785468306 · https://www.facebook.com/ads/library/?id=1739879827566240 · https://www.facebook.com/ads/library/?id=1912691616709003
+- Score 3/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API, snapshot no verificado desde la nube.
+
+### 🎯 Mapas ilustrados y láminas listas para usar (psicología/Lacan 85 mapas, técnicas proyectivas, electrocardiograma 80 láminas, checklist de inspector, juegos sin pantallas) — Listo para Usar · `fichas-tecnicas/manuales-visuales-listo-para-usar` (nodo nuevo, apareció por huella el 2026-12-24) · 2026-12-24 · sesión ES (mañana)
+- **Qué es:** fábrica de PDFs visuales por tema («Lacan en 85 mapas ilustrados», «Técnicas proyectivas, claras y con dibujos», «Todo el electro en 80 láminas», «120 juegos sin pantallas, por edad», «Para que tu equipo sepa lo que pide el inspector»). Precio y entregable no visibles por API (moneda del ad: USD; hay creativos de Lacan en francés).
+- **Por qué es ganador:** cohorte 7+ **18 / 50 activos** de un solo page_id (piso: la API estima 106) · el más viejo visible ~12 días y sigue activo · ningún SKU suelto ≥10 (inspector 8, Lacan 6, técnicas proyectivas 4): el ganador es el molde · ≥3 fechas de creación distintas y ads nuevos de 12-22/12-23 (operador vivo: SKUs nuevos «10 minutos por día, jugando») · sin cara en los títulos.
+- **Qué hacer:** modelar el molde «mapas/láminas ilustradas por tema» en UN tema con demanda propia (psicología clínica o electro para guardia) · destino: mercado hispano u otro que elijas al revisar · ángulo: «claro y con dibujos». Misma familia de molde que las tarjetas de Fenix/Aula Visual (sin verificar vínculo). Verificar en la PC qué entrega y precio.
+- **Ads Library:** MX https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=1515025068353280&search_type=page&media_type=all (país principal no determinado por API)
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir (sin URL en la API). Snapshots: https://www.facebook.com/ads/library/?id=2347633802445889 · https://www.facebook.com/ads/library/?id=1957798408721547 · https://www.facebook.com/ads/library/?id=2441344043377902
+- Score 3/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API, snapshot no verificado desde la nube.
+
+**Señales del día ES (2026-12-24):**
+- Plantillas Premium (1434763969725651): 7 / 38 con 7+ d, archivos para corte láser «+700.000» / Pack Neón Flex / Mini Yesitos; 4 ads cruzan los 7 d mañana (≈11); mecanismo es archivo para producir objetos y posible material pirata; re-medir 12-26.
+- C-Ingeniería (837918803252851, PE): 4 / 17, packs de manuales 3D y Excel de ingeniería a S/ 49-100, 13 SKUs lanzados el 12-23 («Especial Navidad»); re-medir 12-31.
+- Guía Visual de Estudio (1356990224155870): 8 / 16 con 7+ d, creativos en BRL/portugués; fuera de mercado, no cuenta.
+- Educa Virtual (943911375463323): 0 / 10, kits legales/inmobiliarios del 12-22; re-medir 12-29.
+- Molde «Recibe antes de pagar / GRATIS HOY» (Academia Digital, Tu Nueva Versión, Mi pequeño genio, Lectoescritura ya): lanzamientos de hoy, sin cohorte.
+
 ES 2026-12-23 (tarde): nada que pase la vara; se barrió libros estoicismo pdf, Club Libros, Mente estoica y Templanza (por page_ids).
 
 **Señales del día ES (2026-12-23, tarde):**
