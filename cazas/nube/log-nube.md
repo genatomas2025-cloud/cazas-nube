@@ -4,3 +4,4 @@
 |---|---|---|
 
 - 2026-12-11 ES tarde: WebFetch a facebook.com no resuelve (dominio no permitido en la red de la sesión); embudos no verificados.
+- 2026-12-25 ES: conector meta pide re-login (ads_library_search no disponible); no corrió.
