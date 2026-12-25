@@ -55,3 +55,4 @@
 ## [2026-12-24] caza-auto | ES A huella → 2 candidatos a bandeja
 ## [2026-12-24] caza-auto | ES — sin conector de Meta, no corrió
 ## [2026-12-25] caza-auto | ES — sin conector de Meta, no corrió
+## [2026-12-25] caza-auto | ES — sin conector de Meta, no corrió
