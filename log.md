@@ -66,3 +66,4 @@
 ## [2026-12-30] caza-auto | ES — sin conector de Meta, no corrió
 ## [2026-12-30] caza-auto | ES — sin conector de Meta, no corrió
 ## [2026-12-31] caza-auto | ES — sin conector de Meta, no corrió
+## [2026-12-31] caza-auto | ES — sin conector de Meta, no corrió
