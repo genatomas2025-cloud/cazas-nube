@@ -26,6 +26,19 @@ histórico.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2027-01-02: nada que pase la vara; se re-midieron por page_ids las señales pendientes (Templanza, C-Ingeniería, Plantillas Premium, Educa Virtual, Mente estoica, Serie Oficios/Durlock, Tu Solucion Digital, Listo para Usar).
+
+**Señales del día ES (2027-01-02):**
+- Templanza (1295901480275112, PE): 18 / 18 con 7+ d (piso, 18 activos; antes 29 / 50): 11 ads «TRAUMA con mapas visuales» de una sola tanda (~11 d, misma fecha de creación) + 7 «Partituras» de ~29 d; solo 2 fechas de creación distintas (<3) y la oferta «6 mayores genios» ya no está activa: no pasa el filtro de zombis por API; re-medir 01-09.
+- C-Ingeniería (837918803252851, PE): 0 / 12 con 7+ d; relanzó todo como «Enero 2027» (RNE 66 manuales S/ 49, Ley 32069 + 6 Excel S/ 49, 5 cursos + 3D S/ 100), creado 01-01; la cohorte se reinició; re-medir 01-09.
+- Plantillas Premium (1434763969725651): 9 / 30 con 7+ d, corte láser / Neón Flex / Mini Yesitos; mecanismo = archivos para producir objetos; a un ad de la vara, no entra por el mecanismo.
+- Educa Virtual (943911375463323): 3 activos («Kit IPI», comisión, 380 páginas a $31), 0 con 7+ d; cayó de 10 a 3.
+- Mente estoica (1375445832328328): 0 activos (apagó los 50+ ads de lead magnet del 12-23).
+- Serie Oficios (1334674903071850): «Durlock en mapas visuales» bajó de 9 a 3 ads activos (~26 d); 1 ad nuevo («¿Cuántos montantes lleva?», 01-01); la cohorte se apagó.
+- Tu Solucion Digital (1095087657010449, ya tarjeta 12-24): 5 / 50 con 7+ d (est. 58); los ~18 ads de la tarjeta rotaron y hay una tanda nueva de ~40 «Tus fotos…» de hace ~5 d y un test «tu pack ideal» de hoy; re-medir 01-09.
+- Listo para Usar (1515025068353280, ya tarjeta 12-24): ≥40 / 50 con 7+ d (est. 78; antes 18 / 50); maduró, ads de ~26 d en «Técnicas proyectivas» y «Lacan» y SKUs nuevos del 12-26 (Neurociencias, TCC, Freud-Lacan-Jung-Klein, final de febrero); refuerza la tarjeta del 12-24.
+
+
 ### 🎯 Pack 3x1 «+300 productos de papelería» imprimible (agendas, calendarios y cuadernos con tus fotos) — Tu Solucion Digital · `packs-low-ticket/papeleria-imprimible-tu-solucion` (nodo nuevo, apareció por huella el 2026-12-24) · 2026-12-24 · sesión ES (mañana)
 - **Qué es:** pack de papelería imprimible/personalizable («Pack 3x1: +300 productos de papelería»; creativo hermano «Tus fotos en calendarios, agendas y cuadernos»). Precio, entregable y checkout no visibles por API (moneda del ad: USD).
 - **Por qué es ganador:** cohorte 7+ **18 / 44 activos** de un solo page_id (los 44 visibles, bajo el tope) · el más viejo creado ~2026-11-28 (≈26 días) y sigue activo · 17 ads de «Pack 3x1» a lo largo de ≥6 fechas distintas + 26 de «Tus fotos…» creados entre 12-16 y 12-24 (operador vivo, ángulo nuevo en rotación) · sin cara en los títulos.
